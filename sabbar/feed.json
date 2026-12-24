@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:12:00Z",
+ "updatedAt": "2026-12-24T19:57:00Z",
  "balance": 500,
  "marks": {
   "1000PEPEUSDT": [
@@ -28,6 +28,13 @@
     "p": 50000,
     "label": "مقاومة 50,000",
     "label_en": "Resistance 50,000"
+   },
+   {
+    "type": "zone",
+    "hi": 47600,
+    "lo": 47400,
+    "label": "كانت مقاومة، ومستنيينها تبقى دعم",
+    "label_en": "Old resistance, waiting for it to hold as support"
    }
   ],
   "XAUUSDT": [
@@ -137,7 +144,12 @@
     "Price is below the 200-day average"
    ],
    "weak_en": "Many touches can come before a break, and the lows are rising",
-   "wrong_en": "A rise to 63.40, above the highest high there"
+   "wrong_en": "A rise to 63.40, above the highest high there",
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-24T19:52:00Z",
+   "result": "السعر نزل 59.67 من غير ما يطلع للمقاومة عند 62.50 الأول",
+   "result_en": "Price fell to 59.67 without first rising to the resistance at 62.50"
   },
   {
    "n": 4,
@@ -172,6 +184,46 @@
    ],
    "wrong_en": "A drop to 3,623, below the zone",
    "weak_en": "Practice: the level shows on the 1h chart only. The larger trend is down, and liquidity is thin over Christmas"
+  },
+  {
+   "n": 5,
+   "sym": "BTCUSDT",
+   "coin": "بيتكوين",
+   "side": "long",
+   "entry": 47750,
+   "approx": true,
+   "stop": 47050,
+   "target": 49850,
+   "qty": 0.00714,
+   "forecast": 25,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-24T19:57:00Z",
+   "plan": "ندخل لو شمعة ساعة لمست 47,600 وقفلت فوق 47,650، لحد 25 ديسمبر 10 مساءً",
+   "plan_en": "Enter if a 1h candle touches 47,600 and closes above 47,650, until 25 December 10 PM",
+   "why": [
+    "منطقة 47,400 لـ 47,600 رفضت السعر من تحت 3 مرات، واتكسرت لفوق يوم 24",
+    "السعر نازل بسرعة، فبنستنى شمعة رفض قبل ما ندخل"
+   ],
+   "why_en": [
+    "The 47,400 to 47,600 zone rejected price from below 3 times, then broke upward on the 24th",
+    "Price is falling fast, so we wait for a rejection candle before entering"
+   ],
+   "wrong": "لو نزل 47,050، تحت المنطقة",
+   "wrong_en": "A drop to 47,050, below the zone",
+   "weak": "تدريب: المستوى لسه ما اتجربش كدعم. والاتجاه اليومي هابط، ومعانا شراء PEPE اللي بيمشي مع بيتكوين",
+   "weak_en": "Practice: the level has not been tested as support yet. The daily trend is down, and we already hold PEPE, which moves with Bitcoin",
+   "rule": {
+    "kind": "reject",
+    "from": "2026-12-24T20:00:00Z",
+    "until": "2026-12-25T20:00:00Z",
+    "touch": 47600,
+    "close": 47650,
+    "cancelHi": 49950,
+    "cancelLo": 47050,
+    "riskUsd": 5
+   }
   }
  ],
  "lessons": [
