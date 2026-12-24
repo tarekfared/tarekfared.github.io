@@ -9,7 +9,8 @@
     "p1": 0.004151,
     "t2": "2026-12-24T08:00:00Z",
     "p2": 0.003954,
-    "label": "التريند اللي اتكسر"
+    "label": "التريند اللي اتكسر",
+    "label_en": "Broken trend line"
    }
   ],
   "SOLUSDT": [
@@ -17,14 +18,16 @@
     "type": "zone",
     "hi": 63.2,
     "lo": 62.3,
-    "label": "مقاومة: رفضت السعر 4 مرات"
+    "label": "مقاومة: رفضت السعر 4 مرات",
+    "label_en": "Resistance: rejected 4 times"
    }
   ],
   "BTCUSDT": [
    {
     "type": "line",
     "p": 50000,
-    "label": "مقاومة 50,000"
+    "label": "مقاومة 50,000",
+    "label_en": "Resistance 50,000"
    }
   ],
   "XAUUSDT": [
@@ -32,7 +35,8 @@
     "type": "zone",
     "hi": 3579,
     "lo": 3574,
-    "label": "دعم تقريبي"
+    "label": "دعم تقريبي",
+    "label_en": "Approx. support"
    }
   ]
  },
@@ -52,7 +56,12 @@
    ],
    "result": "السعر لمس 60 قبل ما ينزل لدخولنا",
    "strategy": "(أ) ارتداد من مستوى",
-   "at": "2026-12-23T21:25:00Z"
+   "at": "2026-12-23T21:25:00Z",
+   "strategy_en": "(A) Level bounce",
+   "why_en": [
+    "Price bounced near 56.5 two days in a row"
+   ],
+   "result_en": "Price touched 60 before it came down to our entry"
   },
   {
    "n": 2,
@@ -79,7 +88,16 @@
    "strategy": "(ب) كسر وريتيست",
    "grade": "مطابقة",
    "at": "2026-12-24T15:37:00Z",
-   "wrong": "لو نزل 0.003854، تحت أقل قاع في آخر 10 شموع"
+   "wrong": "لو نزل 0.003854، تحت أقل قاع في آخر 10 شموع",
+   "strategy_en": "(B) Break and retest",
+   "plan_en": "Filled at 0.003902 around 8:17 PM. The stop moves to entry at 0.003950",
+   "why_en": [
+    "Price broke a falling trend line",
+    "The 6 PM candle closed above the line",
+    "Price is above the 200-day average"
+   ],
+   "weak_en": "Bitcoin is close to resistance at 50,000, and liquidity is thin on Christmas Eve",
+   "wrong_en": "A drop to 0.003854, below the lowest low of the last 10 candles"
   },
   {
    "n": 3,
@@ -111,7 +129,15 @@
    "strategy": "(أ) ارتداد من مستوى",
    "grade": "مطابقة",
    "at": "2026-12-24T17:03:00Z",
-   "wrong": "لو طلع 63.40، فوق أعلى قمة هناك"
+   "wrong": "لو طلع 63.40، فوق أعلى قمة هناك",
+   "strategy_en": "(A) Level bounce",
+   "plan_en": "Enter if a 1h candle touches 62.50 and closes below 62.20, until 26 December 10 PM",
+   "why_en": [
+    "The zone from 62.3 to 63.2 rejected price 4 times",
+    "Price is below the 200-day average"
+   ],
+   "weak_en": "Many touches can come before a break, and the lows are rising",
+   "wrong_en": "A rise to 63.40, above the highest high there"
   },
   {
    "n": 4,
@@ -137,21 +163,38 @@
     "kind": "limit",
     "from": "2026-12-24T19:06:00Z",
     "until": "2026-12-25T20:00:00Z"
-   }
+   },
+   "strategy_en": "(A) Level bounce",
+   "plan_en": "Enter if price drops to 3,634, until 25 December 10 PM",
+   "why_en": [
+    "The 3,631 to 3,635 zone was a high on the night of the 23rd, and price bounced from it today",
+    "Price is coming back slowly after a rise from 3,575 to 3,668"
+   ],
+   "wrong_en": "A drop to 3,623, below the zone",
+   "weak_en": "Practice: the level shows on the 1h chart only. The larger trend is down, and liquidity is thin over Christmas"
   }
  ],
  "lessons": [
   {
    "idea": "كتر لمس المستوى ممكن يسبق كسر",
-   "what": "مقاومة سولانا اتلمست 4 مرات والقيعان بتعلى"
+   "what": "مقاومة سولانا اتلمست 4 مرات والقيعان بتعلى",
+   "idea_en": "Many touches of a level can come before a break",
+   "what_en": "Solana resistance was touched 4 times while the lows kept rising",
+   "at": "2026-12-24T18:00:00Z"
   },
   {
    "idea": "لو السعر وصل للمستوى بسرعة، نستنى شمعة رفض",
-   "what": "بيع الدهب من 3,612 خسر، وكان ضد صعود سريع"
+   "what": "بيع الدهب من 3,612 خسر، وكان ضد صعود سريع",
+   "idea_en": "If price reaches a level fast, wait for a rejection candle",
+   "what_en": "The gold short from 3,612 lost, and it was against a fast rise",
+   "at": "2026-12-24T18:00:00Z"
   },
   {
    "idea": "هل شرط الاتجاه اليومي بيضيع فرص؟",
-   "what": "بيتكوين طلع من 46,950 لـ 49,900 وما دخلناش"
+   "what": "بيتكوين طلع من 46,950 لـ 49,900 وما دخلناش",
+   "idea_en": "Does the daily trend rule cost us good trades?",
+   "what_en": "Bitcoin rose from 46,950 to 49,900 and we were not in",
+   "at": "2026-12-24T18:00:00Z"
   }
  ],
  "dailyTarget": 3,
@@ -159,12 +202,18 @@
   {
    "what": "دخول عكس حركة سريعة من غير شمعة رفض",
    "check": "قبل كل صفقة: السعر وصل للمستوى بسرعة؟ لو أه، نستنى شمعة ساعة ترفض وتقفل",
-   "again": 0
+   "again": 0,
+   "what_en": "Entering against a fast move without a rejection candle",
+   "check_en": "Before every trade: did price reach the level fast? If yes, wait for a 1h candle that rejects and closes",
+   "at": "2026-12-24T18:00:00Z"
   },
   {
    "what": "بيع عند مقاومة من غير ما نبص على القيعان",
    "check": "قبل كل صفقة: المستوى اتلمس كام مرة؟ والقيعان أو القمم بتضغط عليه؟",
-   "again": 0
+   "again": 0,
+   "what_en": "Selling at resistance without looking at the lows",
+   "check_en": "Before every trade: how many times was the level touched? Are the lows or highs pressing on it?",
+   "at": "2026-12-24T18:00:00Z"
   }
  ]
 }
