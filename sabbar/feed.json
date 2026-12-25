@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T19:57:00Z",
- "balance": 500,
+ "updatedAt": "2026-12-25T08:25:00Z",
+ "balance": 488.83,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -28,13 +28,6 @@
     "p": 50000,
     "label": "مقاومة 50,000",
     "label_en": "Resistance 50,000"
-   },
-   {
-    "type": "zone",
-    "hi": 47600,
-    "lo": 47400,
-    "label": "كانت مقاومة، ومستنيينها تبقى دعم",
-    "label_en": "Old resistance, waiting for it to hold as support"
    }
   ],
   "XAUUSDT": [
@@ -104,7 +97,15 @@
     "Price is above the 200-day average"
    ],
    "weak_en": "Bitcoin is close to resistance at 50,000, and liquidity is thin on Christmas Eve",
-   "wrong_en": "A drop to 0.003854, below the lowest low of the last 10 candles"
+   "wrong_en": "A drop to 0.003854, below the lowest low of the last 10 candles",
+   "final": "loss",
+   "net": -10.79,
+   "exit": 0.003854,
+   "closedAt": "2026-12-24T20:00:00Z",
+   "result": "الكسر ما كملش. بيتكوين نزل بسرعة وشد PEPE معاه",
+   "result_en": "The break did not hold. Bitcoin fell fast and pulled PEPE down",
+   "learned": "دخلنا في نزول سريع من غير شمعة رفض، ودي غلطة اتكررت",
+   "learned_en": "We entered a fast fall with no rejection candle, a repeated mistake"
   },
   {
    "n": 3,
@@ -148,23 +149,23 @@
    "final": "cancelled",
    "net": 0,
    "closedAt": "2026-12-24T19:52:00Z",
-   "result": "السعر نزل 59.67 من غير ما يطلع للمقاومة عند 62.50 الأول",
-   "result_en": "Price fell to 59.67 without first rising to the resistance at 62.50"
+   "result": "السعر نزل 59.67 من غير ما يطلع للمقاومة الأول",
+   "result_en": "Price fell to 59.67 without reaching resistance first"
   },
   {
    "n": 4,
    "sym": "XAUUSDT",
    "coin": "الدهب",
    "side": "long",
-   "entry": 3634,
+   "entry": 3637,
    "stop": 3623,
-   "target": 3667,
-   "qty": 0.4545,
+   "target": 3679,
+   "qty": 0.357,
    "forecast": 25,
    "strategy": "(أ) ارتداد من مستوى",
    "grade": "تدريب",
    "at": "2026-12-24T19:06:00Z",
-   "plan": "ندخل لو السعر نزل ولمس 3,634، لحد 25 ديسمبر 10 مساءً",
+   "plan": "ندخل لو شمعة ساعة لمست 3,634 وقفلت فوق 3,635، لحد 25 ديسمبر 10 مساءً",
    "why": [
     "منطقة 3,631 لـ 3,635 كانت قمة يوم 23 بالليل، والسعر ارتد منها النهارده",
     "السعر راجع لها بهدوء بعد صعود من 3,575 لـ 3,668"
@@ -172,18 +173,24 @@
    "wrong": "لو نزل 3,623، تحت المنطقة",
    "weak": "تدريب: المستوى باين على فريم الساعة بس. والاتجاه الكبير هابط، والسيولة قليلة في الكريسماس",
    "rule": {
-    "kind": "limit",
-    "from": "2026-12-24T19:06:00Z",
-    "until": "2026-12-25T20:00:00Z"
+    "kind": "reject",
+    "from": "2026-12-24T20:20:00Z",
+    "until": "2026-12-25T20:00:00Z",
+    "touch": 3634,
+    "close": 3635,
+    "cancelHi": 3667,
+    "cancelLo": 3623,
+    "riskUsd": 5
    },
    "strategy_en": "(A) Level bounce",
-   "plan_en": "Enter if price drops to 3,634, until 25 December 10 PM",
+   "plan_en": "Enter if a 1h candle touches 3,634 and closes above 3,635, until 25 December 10 PM",
    "why_en": [
     "The 3,631 to 3,635 zone was a high on the night of the 23rd, and price bounced from it today",
     "Price is coming back slowly after a rise from 3,575 to 3,668"
    ],
    "wrong_en": "A drop to 3,623, below the zone",
-   "weak_en": "Practice: the level shows on the 1h chart only. The larger trend is down, and liquidity is thin over Christmas"
+   "weak_en": "Practice: the level shows on the 1h chart only. The larger trend is down, and liquidity is thin over Christmas",
+   "approx": true
   },
   {
    "n": 5,
@@ -223,10 +230,231 @@
     "cancelHi": 49950,
     "cancelLo": 47050,
     "riskUsd": 5
+   },
+   "final": "cancelled",
+   "net": 0,
+   "result": "السعر طلع لحد 50,304 من غير ما ينزل لـ 47,600 الأول",
+   "result_en": "Price rose to 50,304 without dropping to 47,600 first"
+  },
+  {
+   "n": 6,
+   "sym": "DOGEUSDT",
+   "coin": "دوج كوين",
+   "side": "long",
+   "entry": 0.0506,
+   "stop": 0.04964,
+   "target": 0.05348,
+   "qty": 2552.0833,
+   "forecast": 25,
+   "strategy": "موديل LightGBM",
+   "strategy_en": "Model LightGBM",
+   "grade": "تدريب",
+   "at": "2026-12-25T08:10:00Z",
+   "plan": "الستوب يتنقل للدخول عند 0.05156. لو لسه مفتوحة، تتقفل بسعر السوق 26 ديسمبر 10:07 الصبح",
+   "plan_en": "The stop moves to entry at 0.05156. If still open, it closes at market on 26 December, 10:07 AM",
+   "why": [
+    "الموديل قال احتمال الطلوع 62%، والرقم طلع غلط"
+   ],
+   "why_en": [
+    "The model said 62% up, and the number was wrong"
+   ],
+   "wrong": "لو نزل 0.04964",
+   "wrong_en": "A drop to 0.04964",
+   "weak": "الموديل خسر في اختبار الشهرين",
+   "weak_en": "The model lost in the two-month test",
+   "final": "loss",
+   "net": -0.38,
+   "exit": 0.0505,
+   "closedAt": "2026-12-25T08:23:00Z",
+   "result": "غلطة بيانات من كلود، فاتقفلت فورًا",
+   "result_en": "A data mistake by Claude, so it was closed at once",
+   "learned": "نراجع الشموع قبل ما نسأل أي موديل",
+   "learned_en": "Check the candles before asking any model"
+  },
+  {
+   "n": 7,
+   "sym": "1000PEPEUSDT",
+   "coin": "PEPE",
+   "side": "long",
+   "entry": 0.0039329,
+   "stop": 0.003837,
+   "target": 0.0042206,
+   "qty": 25547.4453,
+   "forecast": 25,
+   "strategy": "موديل Kronos-mini",
+   "strategy_en": "Model Kronos-mini",
+   "grade": "تدريب",
+   "at": "2026-12-25T08:10:00Z",
+   "plan": "الستوب يتنقل للدخول عند 0.0040288. لو لسه مفتوحة، تتقفل بسعر السوق 26 ديسمبر 10:07 الصبح",
+   "plan_en": "The stop moves to entry at 0.0040288. If still open, it closes at market on 26 December, 10:07 AM",
+   "why": [
+    "الموديل رسم 60 سيناريو لـ 24 ساعة، و78% منهم طالعين (85% بعد تصليح البيانات)",
+    "PEPE هي السوق الوحيد اللي الموديل كسب فيه في اختبار الشهرين"
+   ],
+   "why_en": [
+    "The model drew 60 paths for 24 hours and 78% rose (85% after the data fix)",
+    "PEPE is the only market where it won in the two-month test"
+   ],
+   "wrong": "لو نزل 0.0038370",
+   "wrong_en": "A drop to 0.0038370",
+   "weak": "نفس الموديل كان هيخسر صفقة 2",
+   "weak_en": "The same model would have lost trade 2",
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-25T08:10:00Z",
+    "until": "2026-12-25T08:10:00Z",
+    "closeAt": "2026-12-26T08:07:00Z"
+   }
+  },
+  {
+   "n": 8,
+   "sym": "BTCUSDT",
+   "coin": "بيتكوين",
+   "side": "short",
+   "entry": 49870.3,
+   "stop": 51071.7,
+   "target": 46266.1,
+   "qty": 0.0020392875,
+   "forecast": 25,
+   "strategy": "موديل Kronos-small",
+   "strategy_en": "Model Kronos-small",
+   "grade": "تدريب",
+   "at": "2026-12-25T08:10:00Z",
+   "plan": "الستوب يتنقل للدخول عند 48,668.9. لو لسه مفتوحة، تتقفل بسعر السوق 26 ديسمبر 10:07 الصبح",
+   "plan_en": "The stop moves to entry at 48,668.9. If still open, it closes at market on 26 December, 10:07 AM",
+   "why": [
+    "كل الـ 60 سيناريو بتوع الموديل نازلين",
+    "السعر لمس 50,304 ورجع تحت 50,000"
+   ],
+   "why_en": [
+    "All 60 model paths fell",
+    "Price touched 50,304 and came back under 50,000"
+   ],
+   "wrong": "لو طلع 51,071.7",
+   "wrong_en": "A rise to 51,071.7",
+   "weak": "أضعف موديل على بيتكوين في اختبار الشهرين",
+   "weak_en": "The weakest model on Bitcoin in the two-month test",
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-25T08:10:00Z",
+    "until": "2026-12-25T08:10:00Z",
+    "closeAt": "2026-12-26T08:07:00Z"
+   }
+  },
+  {
+   "n": 9,
+   "sym": "SOLUSDT",
+   "coin": "سولانا",
+   "side": "short",
+   "entry": 61.84,
+   "stop": 63.03,
+   "target": 58.27,
+   "qty": 2.0588235,
+   "forecast": 25,
+   "strategy": "موديل PPO",
+   "strategy_en": "Model PPO",
+   "grade": "تدريب",
+   "at": "2026-12-25T08:10:00Z",
+   "plan": "الستوب يتنقل للدخول عند 60.65. لو لسه مفتوحة، تتقفل بسعر السوق 26 ديسمبر 10:07 الصبح",
+   "plan_en": "The stop moves to entry at 60.65. If still open, it closes at market on 26 December, 10:07 AM",
+   "why": [
+    "نسختين من 3 من الموديل اختاروا بيع بقوة",
+    "السعر قريب من مقاومة 62.3 لـ 63.2"
+   ],
+   "why_en": [
+    "Two of three model copies chose sell strongly",
+    "Price is near resistance at 62.3 to 63.2"
+   ],
+   "wrong": "لو طلع 63.03",
+   "wrong_en": "A rise to 63.03",
+   "weak": "رأي الموديل بيتغير لما نعيد تدريبه",
+   "weak_en": "Its view changes when it is trained again",
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-25T08:10:00Z",
+    "until": "2026-12-25T08:10:00Z",
+    "closeAt": "2026-12-26T08:07:00Z"
+   }
+  },
+  {
+   "n": 10,
+   "sym": "XAUUSDT",
+   "coin": "الدهب",
+   "side": "short",
+   "entry": 3642.53,
+   "stop": 3660.6,
+   "target": 3588.2,
+   "qty": 0.13535912,
+   "forecast": 25,
+   "strategy": "موديل LSTM",
+   "strategy_en": "Model LSTM",
+   "grade": "تدريب",
+   "at": "2026-12-25T08:10:00Z",
+   "plan": "الستوب يتنقل للدخول عند 3,624.4. لو لسه مفتوحة، تتقفل بسعر السوق 26 ديسمبر 10:07 الصبح",
+   "plan_en": "The stop moves to entry at 3,624.4. If still open, it closes at market on 26 December, 10:07 AM",
+   "why": [
+    "الموديل قال احتمال الطلوع 42% بس، والـ 3 نسخ متفقين",
+    "السعر نازل حوالي 1.7% في 7 أيام"
+   ],
+   "why_en": [
+    "The model gave only 42% up, and all 3 copies agree",
+    "Price is down about 1.7% in 7 days"
+   ],
+   "wrong": "لو طلع 3,660.6",
+   "wrong_en": "A rise to 3,660.6",
+   "weak": "السوق نايم في الكريسماس، والموديل خسر على الدهب",
+   "weak_en": "The market is quiet over Christmas, and the model lost on gold",
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-25T08:10:00Z",
+    "until": "2026-12-25T08:10:00Z",
+    "closeAt": "2026-12-26T08:07:00Z"
+   }
+  },
+  {
+   "n": 11,
+   "sym": "SOLUSDT",
+   "coin": "سولانا",
+   "side": "long",
+   "entry": 61.64,
+   "stop": 59.92,
+   "target": 66.8,
+   "qty": 1.4244186,
+   "forecast": 25,
+   "strategy": "موديل LightGBM",
+   "strategy_en": "Model LightGBM",
+   "grade": "تدريب",
+   "at": "2026-12-25T08:23:00Z",
+   "plan": "الستوب يتنقل للدخول عند 63.36. لو لسه مفتوحة، تتقفل بسعر السوق 26 ديسمبر 10:07 الصبح",
+   "plan_en": "The stop moves to entry at 63.36. If still open, it closes at market on 26 December, 10:07 AM",
+   "why": [
+    "الموديل قال احتمال الطلوع 56% بالبيانات الصح",
+    "السعر طالع حوالي 10.9% في 7 أيام"
+   ],
+   "why_en": [
+    "The model gave 56% up with the corrected data",
+    "Price is up about 10.9% in 7 days"
+   ],
+   "wrong": "لو نزل 59.92",
+   "wrong_en": "A drop to 59.92",
+   "weak": "إشارة ضعيفة، وضد صفقة 9 على نفس العملة",
+   "weak_en": "A weak signal, and against trade 9 on the same coin",
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-25T08:23:00Z",
+    "until": "2026-12-25T08:23:00Z",
+    "closeAt": "2026-12-26T08:07:00Z"
    }
   }
  ],
  "lessons": [
+  {
+   "idea": "الموديل رأي بيتسجل، ومش بياخد القرار",
+   "what": "جربنا 7 موديلز على شهرين، ومفيش واحد كسب في المجموع",
+   "idea_en": "A model is a logged opinion, not the decision",
+   "what_en": "We tested 7 models over two months and none made money overall",
+   "at": "2026-12-25T08:25:00Z"
+  },
   {
    "idea": "كتر لمس المستوى ممكن يسبق كسر",
    "what": "مقاومة سولانا اتلمست 4 مرات والقيعان بتعلى",
@@ -254,7 +482,7 @@
   {
    "what": "دخول عكس حركة سريعة من غير شمعة رفض",
    "check": "قبل كل صفقة: السعر وصل للمستوى بسرعة؟ لو أه، نستنى شمعة ساعة ترفض وتقفل",
-   "again": 0,
+   "again": 1,
    "what_en": "Entering against a fast move without a rejection candle",
    "check_en": "Before every trade: did price reach the level fast? If yes, wait for a 1h candle that rejects and closes",
    "at": "2026-12-24T18:00:00Z"
@@ -266,6 +494,14 @@
    "what_en": "Selling at resistance without looking at the lows",
    "check_en": "Before every trade: how many times was the level touched? Are the lows or highs pressing on it?",
    "at": "2026-12-24T18:00:00Z"
+  },
+  {
+   "what": "دخول ببيانات من غير مراجعة",
+   "check": "قبل كل صفقة موديل: الشموع اللي الموديل شافها اتقارنت بالشارت الحقيقي؟",
+   "again": 0,
+   "what_en": "Entering on data that was not checked",
+   "check_en": "Before every model trade: were the candles compared with the real chart?",
+   "at": "2026-12-25T08:25:00Z"
   }
  ]
 }
