@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T08:25:00Z",
- "balance": 488.83,
+ "updatedAt": "2026-12-25T18:10:00Z",
+ "balance": 488.73,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -304,7 +304,15 @@
     "from": "2026-12-25T08:10:00Z",
     "until": "2026-12-25T08:10:00Z",
     "closeAt": "2026-12-26T08:07:00Z"
-   }
+   },
+   "final": "even",
+   "net": -0.1,
+   "exit": 0.0039329,
+   "closedAt": "2026-12-25T13:20:00Z",
+   "result": "السعر وصل 0.004074 ورجع لسعر الدخول مع نزول بيتكوين. خسرنا العمولة بس",
+   "result_en": "Price reached 0.004074, then came back to entry as Bitcoin fell. Only fees were lost",
+   "learned": "الموديل صح في الاتجاه الأول، بس السعر ما وصلش للهدف. صفقة واحدة ما تثبتش حاجة",
+   "learned_en": "The model was right at first, but price never reached the target. One trade proves nothing"
   },
   {
    "n": 8,
@@ -444,6 +452,88 @@
     "from": "2026-12-25T08:23:00Z",
     "until": "2026-12-25T08:23:00Z",
     "closeAt": "2026-12-26T08:07:00Z"
+   }
+  },
+  {
+   "n": 12,
+   "sym": "1000PEPEUSDT",
+   "coin": "PEPE",
+   "side": "long",
+   "entry": 0.00389,
+   "approx": true,
+   "stop": 0.0038,
+   "target": 0.00416,
+   "qty": 38888.9,
+   "forecast": 25,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-25T18:10:00Z",
+   "plan": "ندخل لو شمعة ساعة لمست 0.00387 وقفلت فوق 0.003875، لحد 26 ديسمبر 10 مساءً",
+   "plan_en": "Enter if a 1h candle touches 0.00387 and closes above 0.003875, until 26 December 10 PM",
+   "why": [
+    "منطقة 0.00381 لـ 0.00387 رفعت السعر 5 مرات من يوم 21",
+    "القيعان هناك مش بتنزل",
+    "السعر فوق متوسط 200 يوم"
+   ],
+   "why_en": [
+    "The 0.00381 to 0.00387 zone lifted price 5 times since the 21st",
+    "The lows there are not falling",
+    "Price is above the 200-day average"
+   ],
+   "wrong": "لو نزل 0.0038، تحت كل القيعان دي",
+   "wrong_en": "A drop to 0.0038, below all those lows",
+   "weak": "بيتكوين اترفض من 50,670 وبينزل، وPEPE بيمشي وراه",
+   "weak_en": "Bitcoin was rejected at 50,670 and is falling, and PEPE follows it",
+   "rule": {
+    "kind": "reject",
+    "from": "2026-12-25T18:10:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "touch": 0.00387,
+    "close": 0.003875,
+    "cancelHi": 0.00407,
+    "cancelLo": 0.0038,
+    "riskUsd": 3.5
+   }
+  },
+  {
+   "n": 13,
+   "sym": "XAGUSDT",
+   "coin": "فضة",
+   "side": "long",
+   "entry": 42.6,
+   "approx": true,
+   "stop": 42.3,
+   "target": 43.5,
+   "qty": 11.667,
+   "forecast": 25,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-25T18:10:00Z",
+   "plan": "ندخل لو شمعة ساعة لمست 42.55 وقفلت فوق 42.58، لحد 28 ديسمبر 10 مساءً",
+   "plan_en": "Enter if a 1h candle touches 42.55 and closes above 42.58, until 28 December 10 PM",
+   "why": [
+    "منطقة 42.40 لـ 42.55 رفعت السعر 4 مرات يومي 24 و25",
+    "القيعان بتعلى: 42.40 ثم 42.46 ثم 42.53 ثم 42.59"
+   ],
+   "why_en": [
+    "The 42.40 to 42.55 zone lifted price 4 times on the 24th and 25th",
+    "The lows are rising: 42.40, 42.46, 42.53, 42.59"
+   ],
+   "wrong": "لو نزل 42.30، تحت المنطقة",
+   "wrong_en": "A drop to 42.30, below the zone",
+   "weak": "الاتجاه اليومي هابط، والسوق نايم في الكريسماس، والستوب قريب فالعمولة كبيرة",
+   "weak_en": "The daily trend is down, the market is quiet over Christmas, and the close stop makes fees large",
+   "rule": {
+    "kind": "reject",
+    "from": "2026-12-25T18:10:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "touch": 42.55,
+    "close": 42.58,
+    "cancelHi": 43.05,
+    "cancelLo": 42.3,
+    "riskUsd": 3.5
    }
   }
  ],
