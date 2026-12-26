@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:10:00Z",
+ "updatedAt": "2026-12-26T14:15:00Z",
  "balance": 486.04,
  "marks": {
   "1000PEPEUSDT": [
@@ -646,6 +646,496 @@
      "lo": 42.4
     }
    ]
+  },
+  {
+   "n": 14,
+   "sym": "ETHUSDT",
+   "coin": "إيثريوم",
+   "side": "long",
+   "entry": 1577.43,
+   "stop": 1569.8,
+   "target": 1592.69,
+   "qty": 0.47545691,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "دخلنا بسعر السوق 1,577.43. الستوب يتنقل للدخول عند 1,585.06. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Entered at market, 1,577.43. The stop moves to entry at 1,585.06. Closed after 24 hours at most",
+   "why": [
+    "السعر ارتد مرتين على فريم الساعة من 1,570.3",
+    "شمعة الساعة الأخيرة قفلت طالعة عند 1,578",
+    "القيعان بتعلى: 1,555 ثم 1,570 ثم 1,573"
+   ],
+   "why_en": [
+    "Price bounced twice on the 1h chart from 1,570.3",
+    "The last 1h candle closed up at 1,578",
+    "The lows are rising: 1,555, 1,570, 1,573"
+   ],
+   "wrong": "لو نزل 1,569.8، تحت القاعين",
+   "wrong_en": "A drop to 1,569.8, below both lows",
+   "weak": "الخبر ضدها: مشغل كبير في Lido اتخترق وبيسحب إيثريوم. والاتجاه اليومي هابط",
+   "weak_en": "News is against it: a large Lido operator was breached and is withdrawing ether. The daily trend is down",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 1571,
+     "lo": 1570.3
+    }
+   ],
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T14:08:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   },
+   "enteredAt": "2026-12-26T14:08:00Z"
+  },
+  {
+   "n": 15,
+   "sym": "XRPUSDT",
+   "coin": "ريبل",
+   "side": "long",
+   "entry": 0.8062,
+   "stop": 0.8029,
+   "target": 0.8128,
+   "qty": 930.29025056,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "دخلنا بسعر السوق 0.8062. الستوب يتنقل للدخول عند 0.8095. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Entered at market, 0.8062. The stop moves to entry at 0.8095. Closed after 24 hours at most",
+   "why": [
+    "منطقة 0.8058 لـ 0.8067 وقفت السعر 5 مرات النهارده",
+    "شمعة الساعة قفلت فوقها عند 0.8076",
+    "السعر رجع يختبرها من فوق"
+   ],
+   "why_en": [
+    "The 0.8058 to 0.8067 zone stopped price 5 times today",
+    "A 1h candle closed above it at 0.8076",
+    "Price came back to test it"
+   ],
+   "wrong": "لو نزل 0.8029، تحت قاع آخر ساعة",
+   "wrong_en": "A drop to 0.8029, below the last 1h low",
+   "weak": "السعر جوه المنطقة مش فوقها، فالكسر ممكن يكون كاذب. والاتجاه اليومي هابط",
+   "weak_en": "Price is inside the zone, not above it, so the break may be false. The daily trend is down",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.8067,
+     "lo": 0.8058
+    }
+   ],
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T14:08:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   },
+   "enteredAt": "2026-12-26T14:08:00Z"
+  },
+  {
+   "n": 16,
+   "sym": "BNBUSDT",
+   "coin": "بي إن بي",
+   "side": "long",
+   "entry": 466.98,
+   "stop": 465.0,
+   "target": 470.94,
+   "qty": 1.6060645,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "دخلنا بسعر السوق 466.98. الستوب يتنقل للدخول عند 468.96. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Entered at market, 466.98. The stop moves to entry at 468.96. Closed after 24 hours at most",
+   "why": [
+    "ارتد 3 مرات على فريم الساعة من حوالي 465.7",
+    "أقوى عملة في المجموعة: نازلة 0.2% بس في اليوم",
+    "السعر فوق متوسط 20 ساعة"
+   ],
+   "why_en": [
+    "Bounced 3 times on the 1h chart from about 465.7",
+    "The strongest coin in the group: down only 0.2% on the day",
+    "Price is above its 20-hour average"
+   ],
+   "wrong": "لو نزل 465، تحت القيعان دي",
+   "wrong_en": "A drop to 465, below those lows",
+   "weak": "فيه مقاومة عند 468.7 قبل الهدف. والاتجاه اليومي هابط",
+   "weak_en": "Resistance at 468.7 comes before the target. The daily trend is down",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 466.0,
+     "lo": 465.5
+    }
+   ],
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T14:08:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   },
+   "enteredAt": "2026-12-26T14:08:00Z"
+  },
+  {
+   "n": 17,
+   "sym": "SUIUSDT",
+   "coin": "سوي",
+   "side": "short",
+   "entry": 0.5715,
+   "stop": 0.5738,
+   "target": 0.5669,
+   "qty": 1312.33595801,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "دخلنا بسعر السوق 0.5715. الستوب يتنقل للدخول عند 0.5692. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Entered at market, 0.5715. The stop moves to entry at 0.5692. Closed after 24 hours at most",
+   "why": [
+    "دعم 0.5727 لـ 0.5729 اتكسر لتحت",
+    "السعر رجع يختبره 3 مرات واترفض عند 0.5732",
+    "عملت قاع أقل النهارده، وبيتكوين ما عملش"
+   ],
+   "why_en": [
+    "Support at 0.5727 to 0.5729 broke down",
+    "Price retested it 3 times and was rejected at 0.5732",
+    "It made a lower low today while Bitcoin did not"
+   ],
+   "wrong": "لو طلع 0.5738، فوق الرفض",
+   "wrong_en": "A rise to 0.5738, above the rejection",
+   "weak": "فيه دعم عند 0.5683 قبل الهدف",
+   "weak_en": "Support at 0.5683 comes before the target",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.5731,
+     "lo": 0.5727
+    }
+   ],
+   "rule": {
+    "kind": "market",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T14:08:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   },
+   "enteredAt": "2026-12-26T14:08:00Z"
+  },
+  {
+   "n": 18,
+   "sym": "LINKUSDT",
+   "coin": "تشين لينك",
+   "side": "long",
+   "entry": 7.82,
+   "stop": 7.783,
+   "target": 7.894,
+   "qty": 95.90792839,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "أمر معلق عند 7.820، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 7.857. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 7.820, cancelled at 10 PM. The stop moves to entry at 7.857. Closed after 24 hours at most",
+   "why": [
+    "منطقة 7.788 لـ 7.801 رفعت السعر 3 مرات على فريم الساعة",
+    "شمعة الساعة الأخيرة قفلت طالعة عند 7.828"
+   ],
+   "why_en": [
+    "The 7.788 to 7.801 zone lifted price 3 times on the 1h chart",
+    "The last 1h candle closed up at 7.828"
+   ],
+   "wrong": "لو نزل 7.783، تحت القيعان دي",
+   "wrong_en": "A drop to 7.783, below those lows",
+   "weak": "فيه مقاومة قريبة عند 7.855. والاتجاه اليومي هابط",
+   "weak_en": "Resistance is close at 7.855. The daily trend is down",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 7.801,
+     "lo": 7.788
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 19,
+   "sym": "BTCUSDT",
+   "coin": "بيتكوين",
+   "side": "long",
+   "entry": 49390,
+   "stop": 49155,
+   "target": 49860,
+   "qty": 0.01518526,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "أمر معلق عند 49,390.0، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 49,625.0. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 49,390.0, cancelled at 10 PM. The stop moves to entry at 49,625.0. Closed after 24 hours at most",
+   "why": [
+    "منطقة 49,167 لـ 49,230 رفعت السعر 3 مرات على فريم الساعة",
+    "السعر رجع فوق 49,430 بعد نزلة الظهر لـ 48,618"
+   ],
+   "why_en": [
+    "The 49,167 to 49,230 zone lifted price 3 times on the 1h chart",
+    "Price is back above 49,430 after the noon drop to 48,618"
+   ],
+   "wrong": "لو نزل 49,155، تحت المنطقة",
+   "wrong_en": "A drop to 49,155, below the zone",
+   "weak": "بيتكوين مش قادر يثبت فوق 50,000. والاتجاه اليومي هابط",
+   "weak_en": "Bitcoin cannot hold above 50,000. The daily trend is down",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 49230,
+     "lo": 49167
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 20,
+   "sym": "LTCUSDT",
+   "coin": "لايتكوين",
+   "side": "long",
+   "entry": 41.98,
+   "stop": 41.79,
+   "target": 42.36,
+   "qty": 17.86565031,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "أمر معلق عند 41.98، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 42.17. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 41.98, cancelled at 10 PM. The stop moves to entry at 42.17. Closed after 24 hours at most",
+   "why": [
+    "ارتد مرتين على فريم الساعة من 41.83 لـ 41.86",
+    "أقوى من بيتكوين النهارده",
+    "القيعان بتعلى: 41.60 ثم 41.83 ثم 41.86"
+   ],
+   "why_en": [
+    "Bounced twice on the 1h chart from 41.83 to 41.86",
+    "Stronger than Bitcoin today",
+    "The lows are rising: 41.60, 41.83, 41.86"
+   ],
+   "wrong": "لو نزل 41.79، تحت القاعين",
+   "wrong_en": "A drop to 41.79, below both lows",
+   "weak": "السعر لازم ينزل 0.36% الأول، وممكن ما ندخلش. والاتجاه اليومي هابط",
+   "weak_en": "Price must first drop 0.36%, so it may not fill. The daily trend is down",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 41.87,
+     "lo": 41.83
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 21,
+   "sym": "ADAUSDT",
+   "coin": "كاردانو",
+   "side": "short",
+   "entry": 0.1273,
+   "stop": 0.1279,
+   "target": 0.1261,
+   "qty": 5891.59465829,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "أمر معلق عند 0.1273، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 0.1267. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 0.1273, cancelled at 10 PM. The stop moves to entry at 0.1267. Closed after 24 hours at most",
+   "why": [
+    "منطقة 0.1274 لـ 0.1277 رفضت السعر 4 مرات النهارده",
+    "السعر تحت متوسط 20 ساعة و200 ساعة",
+    "نازلة 2.6% في اليوم، أضعف من بيتكوين"
+   ],
+   "why_en": [
+    "The 0.1274 to 0.1277 zone rejected price 4 times today",
+    "Price is below its 20-hour and 200-hour averages",
+    "Down 2.6% on the day, weaker than Bitcoin"
+   ],
+   "wrong": "لو طلع 0.1279، فوق كل القمم دي",
+   "wrong_en": "A rise to 0.1279, above all those highs",
+   "weak": "الهدف عند قاع النهارده بالظبط، وممكن يرتد قبله",
+   "weak_en": "The target sits right at today's low and price may bounce before it",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.1277,
+     "lo": 0.1274
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 22,
+   "sym": "AVAXUSDT",
+   "coin": "أفالانش",
+   "side": "short",
+   "entry": 5.73,
+   "stop": 5.757,
+   "target": 5.676,
+   "qty": 130.89005236,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "أمر معلق عند 5.730، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 5.703. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 5.730, cancelled at 10 PM. The stop moves to entry at 5.703. Closed after 24 hours at most",
+   "why": [
+    "منطقة 5.734 لـ 5.751 رفضت السعر 4 مرات النهارده",
+    "أضعف عملة في المجموعة: نازلة 3.6% في اليوم",
+    "السعر تحت متوسط 20 ساعة و200 ساعة"
+   ],
+   "why_en": [
+    "The 5.734 to 5.751 zone rejected price 4 times today",
+    "The weakest coin in the group: down 3.6% on the day",
+    "Price is below its 20-hour and 200-hour averages"
+   ],
+   "wrong": "لو طلع 5.757، فوق المنطقة",
+   "wrong_en": "A rise to 5.757, above the zone",
+   "weak": "نزلت كتير، وممكن ترتد بسرعة",
+   "weak_en": "It already fell a lot and may bounce fast",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 5.751,
+     "lo": 5.734
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 23,
+   "sym": "DOGEUSDT",
+   "coin": "دوج كوين",
+   "side": "short",
+   "entry": 0.0494,
+   "stop": 0.04962,
+   "target": 0.04896,
+   "qty": 15182.18623482,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:08:00Z",
+   "plan": "أمر معلق عند 0.04940، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 0.04918. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 0.04940, cancelled at 10 PM. The stop moves to entry at 0.04918. Closed after 24 hours at most",
+   "why": [
+    "السعر اترفض مرتين على فريم الساعة من 0.04946",
+    "دعم إمبارح 0.04947 اتكسر وبقى مقاومة",
+    "السعر تحت متوسط 20 ساعة"
+   ],
+   "why_en": [
+    "Price was rejected twice on the 1h chart from 0.04946",
+    "Yesterday's support at 0.04947 broke and became resistance",
+    "Price is below its 20-hour average"
+   ],
+   "wrong": "لو طلع 0.04962، فوق الرفض",
+   "wrong_en": "A rise to 0.04962, above the rejection",
+   "weak": "القيعان مش بتنزل، فالمقاومة ممكن تتكسر",
+   "weak_en": "The lows are not falling, so resistance may break",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.04948,
+     "lo": 0.04944
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:08:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
   }
  ],
  "lessons": [
@@ -735,9 +1225,9 @@
  ],
  "system": "النظام من 26 ديسمبر: فيوتشر 75x وهامش 10$، تداول يومي بس. الستوب من 0.3% لـ 0.5%، والهدف ضعفه، وأقصى مدة 24 ساعة.",
  "system_en": "Rules from 26 December: 75x futures, 10$ margin, day trades only. Stop 0.3% to 0.5%, target twice the stop, 24 hours at most.",
- "note": "مفيش صفقات جديدة لحد 27 ديسمبر، لأننا خسرنا 3 مرات ورا بعض.",
- "note_en": "No new trades until 27 December, after 3 losses in a row.",
- "noteUntil": "2026-12-26T22:00:00Z",
+ "note": "10 صفقات دخلوا يوم 26 بطلب خاص، فوق حد المخاطرة. لو كلهم خسروا، الخسارة حوالي 41$.",
+ "note_en": "10 trades on the 26th were a special request, above the risk limit. If all lose, that is about 41$.",
+ "noteUntil": "2026-12-27T14:10:00Z",
  "breakeven": "في نظام الفيوتشر الهدف ضعف الستوب، فمحتاجين نكسب من 40% لـ 44% من الصفقات عشان نتعادل بعد العمولة.",
  "breakeven_en": "In the futures rules the target is twice the stop, so 40% to 44% wins is break-even after fees."
 }
