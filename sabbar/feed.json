@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T23:27:00Z",
+ "updatedAt": "2026-12-26T23:32:00Z",
  "balance": 450.69,
  "marks": {
   "1000PEPEUSDT": [
@@ -3334,5 +3334,6 @@
   "Stop 0.4% and goal 2%, and the stop follows the price: at 1% it keeps 0.5%, at 2% it keeps 1.5%, and so on",
   "News and the mistakes list were checked before entry, not after",
   "No limit on the number, but if everything loses the balance stays above 400$"
- ]
+ ],
+ "noteBtc": true
 }
