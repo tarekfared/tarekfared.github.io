@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T23:15:00Z",
+ "updatedAt": "2026-12-26T23:27:00Z",
  "balance": 450.69,
  "marks": {
   "1000PEPEUSDT": [
@@ -1964,7 +1964,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T18:10:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 32,
@@ -2118,7 +2123,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T18:10:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 34,
@@ -2740,7 +2750,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T23:15:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 42,
@@ -2814,7 +2829,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T23:15:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 43,
@@ -2894,7 +2914,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T23:15:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 44,
@@ -2968,7 +2993,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T23:15:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 45,
@@ -3036,7 +3066,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T23:15:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   },
   {
    "n": 46,
@@ -3098,10 +3133,22 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-26T23:15:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T23:27:00Z",
+   "result": "وقفتها قبل الدخول: خط بيتكوين على الساعة نازل، والصفقة شراء. ترجع لو بيتكوين قفل فوق الخط",
+   "result_en": "Stopped before entry: the Bitcoin line on the 1h chart is falling, and this is a long. It can come back if Bitcoin closes above the line"
   }
  ],
  "lessons": [
+  {
+   "idea": "خط بيتكوين يتراجع قبل أي صفقة",
+   "what": "كل صفقات 26 ديسمبر (15) اتفتحت وخط بيتكوين طالع على 4 ساعات ونازل على الساعة. الخسارة 35.35$. الخط لوحده مش كفاية: في اختبار السنتين متوسطه قريب من الصفر من غير باقي الشروط",
+   "idea_en": "Check the Bitcoin line before every trade",
+   "what_en": "All 15 trades of 26 December opened while the Bitcoin line was rising on the 4h and falling on the 1h. The loss was 35.35$. The line alone is not enough: in the two-year test it averaged close to zero without the other conditions",
+   "at": "2026-12-26T23:27:00Z"
+  },
   {
    "idea": "ندخل بس لما الاتجاهات كلها وبيتكوين ماشيين مع بعض",
    "what": "اختبار سنتين على 9 عملات: 2,284 صفقة كده كسبوا في المتوسط حوالي 0.9$ للصفقة، والباقي كان حوالي صفر أو خسارة. ده تقدير، وأسوأ حساب ليه خسارة 0.96$",
@@ -3246,10 +3293,10 @@
   },
   {
    "what": "شراء أو بيع عملة وبيتكوين ماشي عكسنا",
-   "check": "بيتكوين على 15 دقيقة والساعة ماشي عكس الصفقة؟ لو أه، نستنى لحد ما يهدى",
+   "check": "خط بيتكوين على الساعة أو 4 ساعات عكس الصفقة؟ لو أه، ما ندخلش",
    "again": 0,
    "what_en": "Trading a coin while Bitcoin moves against us",
-   "check_en": "Is Bitcoin moving against the trade on 15m and 1h? If yes, wait for calm",
+   "check_en": "Is the Bitcoin line on the 1h or 4h against the trade? If yes, no entry",
    "at": "2026-12-26T14:25:00Z"
   },
   {
@@ -3263,13 +3310,14 @@
  ],
  "system": "فيوتشر 75x وهامش 10$، تداول يومي بس. الستوب من 0.3% لـ 0.5%، والهدف 2%. الستوب يمشي ورا السعر: كسبنا 1% يحفظ 0.5%، و2% يحفظ 1.5%، وهكذا.",
  "system_en": "75x futures, 10$ margin, day trades only. Stop 0.3% to 0.5%, goal 2%. The stop follows the price: at 1% profit it keeps 0.5%, at 2% it keeps 1.5%, and so on.",
- "note": "مفيش حد لعدد الصفقات من 27 ديسمبر. الحد الوحيد: لو كل المفتوح والمعلق خسر، الرصيد يفضل فوق 400$.",
- "note_en": "No limit on the number of trades from 27 December. The only limit: if everything open and pending loses, the balance stays above 400$.",
- "noteUntil": "2026-12-29T08:00:00Z",
+ "note": "خط بيتكوين: على 4 ساعات طالع، وعلى الساعة نازل وواقف حوالي 49,440. الاتنين عكس بعض، فمفيش دخول جديد لحد ما شمعة ساعة تقفل فوق الخط.",
+ "note_en": "Bitcoin line: rising on the 4h, falling on the 1h at about 49,440. They disagree, so no new entries until a 1h candle closes above it.",
+ "noteUntil": "2026-12-27T09:00:00Z",
  "breakeven": "خسارة الصفقة حوالي 3.75$. لو كسبنا 1% ورجعنا، نحفظ حوالي 3$. لو كسبنا 2% ورجعنا، نحفظ حوالي 10.50$. يعني مكسب 2% واحد بيغطي حوالي 3 خساير.",
  "breakeven_en": "A loss is about 3.75$. If we reach 1% and price comes back, we keep about 3$. If we reach 2%, we keep about 10.50$. One 2% win covers about 3 losses.",
  "rules": [
-  "الاتجاه واحد على 4 ساعات و20 يوم، وبيتكوين على الساعة ماشي معاه. لو واحد عكس، ما ندخلش",
+  "أول حاجة خط بيتكوين (آخر قاعين أو قمتين) على الساعة و4 ساعات. لو واحد منهم عكس الصفقة، ما ندخلش",
+  "اتجاه العملة نفسها واحد على 4 ساعات و20 يوم، وبيتكوين على الساعة ماشي معاه",
   "حركة العملة 0.9% أو أكتر في الساعة، عشان الهدف 2% يبقى ممكن",
   "شراء: كسر أعلى سعر في 20 ساعة بقفلة ساعة. بيع: كسر أقل سعر، أو رجوع للمستوى بعد كسره",
   "المستوى اتلمس مرتين على الأقل على فريم الساعة",
@@ -3278,7 +3326,8 @@
   "العدد مفتوح، بس لو كله خسر الرصيد يفضل فوق 400$"
  ],
  "rules_en": [
-  "4-hour and 20-day trends agree, and Bitcoin on the 1h goes the same way. If one disagrees, no entry",
+  "First, the Bitcoin trendline (last two lows or highs) on the 1h and 4h. If either is against the trade, no entry",
+  "The coin's own 4-hour and 20-day trends agree, and Bitcoin on the 1h goes the same way",
   "The coin moves 0.9% or more an hour, so a 2% goal is possible",
   "Long: a 1h close above the 20-hour high. Short: a break of the 20-hour low, or a retest after it",
   "The level was touched at least twice on the 1h chart",
