@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T23:32:00Z",
+ "updatedAt": "2026-12-26T23:52:00Z",
  "balance": 450.69,
  "marks": {
   "1000PEPEUSDT": [
@@ -3144,17 +3144,17 @@
  "lessons": [
   {
    "idea": "خط بيتكوين يتراجع قبل أي صفقة",
-   "what": "كل صفقات 26 ديسمبر (15) اتفتحت وخط بيتكوين طالع على 4 ساعات ونازل على الساعة. الخسارة 35.35$. الخط لوحده مش كفاية: في اختبار السنتين متوسطه قريب من الصفر من غير باقي الشروط",
+   "what": "كل صفقات 26 ديسمبر (15) اتفتحت وخط بيتكوين طالع على 4 ساعات ونازل على الساعة. الخسارة 35.35$. الخط بيقلل الخسارة في الاختبار شوية، بس مش كفاية لوحده",
    "idea_en": "Check the Bitcoin line before every trade",
-   "what_en": "All 15 trades of 26 December opened while the Bitcoin line was rising on the 4h and falling on the 1h. The loss was 35.35$. The line alone is not enough: in the two-year test it averaged close to zero without the other conditions",
+   "what_en": "All 15 trades of 26 December opened while the Bitcoin line was rising on the 4h and falling on the 1h. The loss was 35.35$. In the test the line cut losses a little, but it is not enough alone",
    "at": "2026-12-26T23:27:00Z"
   },
   {
-   "idea": "ندخل بس لما الاتجاهات كلها وبيتكوين ماشيين مع بعض",
-   "what": "اختبار سنتين على 9 عملات: 2,284 صفقة كده كسبوا في المتوسط حوالي 0.9$ للصفقة، والباقي كان حوالي صفر أو خسارة. ده تقدير، وأسوأ حساب ليه خسارة 0.96$",
-   "idea_en": "Enter only when the trends and Bitcoin all agree",
-   "what_en": "A two-year test on 9 coins: 2,284 such trades made about 0.9$ each on average, and the rest made nothing or lost. This is an estimate, and its worst case is a 0.96$ loss",
-   "at": "2026-12-26T23:15:00Z"
+   "idea": "تصحيح: الستوب 0.4% أضيق من اللازم",
+   "what": "رقم 0.9$ مكسب اللي كان هنا طلع غلط. نفس الصفقات على شموع 15 دقيقة خسرت حوالي 0.51$ في المتوسط. جربنا 14 طريقة دخول، ومفيش واحدة كسبت بستوب 0.4%",
+   "idea_en": "Correction: a 0.4% stop is too tight",
+   "what_en": "The 0.9$ gain shown here was wrong. On 15-minute candles the same trades lost about 0.51$ each on average. We tried 14 ways to enter, and none made money with a 0.4% stop",
+   "at": "2026-12-26T23:52:00Z"
   },
   {
    "idea": "صفقات 14 لـ 30 ما كانش فيهم واحدة ماشية على الشرط ده",
@@ -3310,9 +3310,9 @@
  ],
  "system": "فيوتشر 75x وهامش 10$، تداول يومي بس. الستوب من 0.3% لـ 0.5%، والهدف 2%. الستوب يمشي ورا السعر: كسبنا 1% يحفظ 0.5%، و2% يحفظ 1.5%، وهكذا.",
  "system_en": "75x futures, 10$ margin, day trades only. Stop 0.3% to 0.5%, goal 2%. The stop follows the price: at 1% profit it keeps 0.5%, at 2% it keeps 1.5%, and so on.",
- "note": "خط بيتكوين: على 4 ساعات طالع، وعلى الساعة نازل وواقف حوالي 49,440. الاتنين عكس بعض، فمفيش دخول جديد لحد ما شمعة ساعة تقفل فوق الخط.",
- "note_en": "Bitcoin line: rising on the 4h, falling on the 1h at about 49,440. They disagree, so no new entries until a 1h candle closes above it.",
- "noteUntil": "2026-12-27T09:00:00Z",
+ "note": "مفيش صفقات 75x جديدة مؤقتًا: الاختبار الأدق قال إن الستوب 0.4% بيخسر في المتوسط. مستنيين قرار الستوب والرافعة.",
+ "note_en": "New 75x trades are on hold: a more accurate test says the 0.4% stop loses on average. Waiting for a decision on stop and leverage.",
+ "noteUntil": "2026-12-28T20:00:00Z",
  "breakeven": "خسارة الصفقة حوالي 3.75$. لو كسبنا 1% ورجعنا، نحفظ حوالي 3$. لو كسبنا 2% ورجعنا، نحفظ حوالي 10.50$. يعني مكسب 2% واحد بيغطي حوالي 3 خساير.",
  "breakeven_en": "A loss is about 3.75$. If we reach 1% and price comes back, we keep about 3$. If we reach 2%, we keep about 10.50$. One 2% win covers about 3 losses.",
  "rules": [
@@ -3335,5 +3335,5 @@
   "News and the mistakes list were checked before entry, not after",
   "No limit on the number, but if everything loses the balance stays above 400$"
  ],
- "noteBtc": true
+ "noteBtc": false
 }
