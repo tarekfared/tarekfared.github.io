@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T18:10:00Z",
- "balance": 488.73,
+ "updatedAt": "2026-12-26T12:10:00Z",
+ "balance": 486.04,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -61,7 +61,14 @@
    "why_en": [
     "Price bounced near 56.5 two days in a row"
    ],
-   "result_en": "Price touched 60 before it came down to our entry"
+   "result_en": "Price touched 60 before it came down to our entry",
+   "closedAt": "2026-12-24T17:00:00Z",
+   "marks": [
+    {
+     "type": "line",
+     "p": 56.5
+    }
+   ]
   },
   {
    "n": 2,
@@ -105,7 +112,17 @@
    "result": "الكسر ما كملش. بيتكوين نزل بسرعة وشد PEPE معاه",
    "result_en": "The break did not hold. Bitcoin fell fast and pulled PEPE down",
    "learned": "دخلنا في نزول سريع من غير شمعة رفض، ودي غلطة اتكررت",
-   "learned_en": "We entered a fast fall with no rejection candle, a repeated mistake"
+   "learned_en": "We entered a fast fall with no rejection candle, a repeated mistake",
+   "enteredAt": "2026-12-24T18:17:00Z",
+   "marks": [
+    {
+     "type": "trend",
+     "t1": "2026-12-22T22:00:00Z",
+     "p1": 0.004151,
+     "t2": "2026-12-24T08:00:00Z",
+     "p2": 0.003954
+    }
+   ]
   },
   {
    "n": 3,
@@ -150,7 +167,14 @@
    "net": 0,
    "closedAt": "2026-12-24T19:52:00Z",
    "result": "السعر نزل 59.67 من غير ما يطلع للمقاومة الأول",
-   "result_en": "Price fell to 59.67 without reaching resistance first"
+   "result_en": "Price fell to 59.67 without reaching resistance first",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 63.2,
+     "lo": 62.3
+    }
+   ]
   },
   {
    "n": 4,
@@ -190,7 +214,19 @@
    ],
    "wrong_en": "A drop to 3,623, below the zone",
    "weak_en": "Practice: the level shows on the 1h chart only. The larger trend is down, and liquidity is thin over Christmas",
-   "approx": true
+   "approx": true,
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-25T20:00:00Z",
+   "result": "الوقت خلص، والسعر ما نزلش لـ 3,634",
+   "result_en": "Time ran out and price never came down to 3,634",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 3635,
+     "lo": 3631
+    }
+   ]
   },
   {
    "n": 5,
@@ -234,7 +270,15 @@
    "final": "cancelled",
    "net": 0,
    "result": "السعر طلع لحد 50,304 من غير ما ينزل لـ 47,600 الأول",
-   "result_en": "Price rose to 50,304 without dropping to 47,600 first"
+   "result_en": "Price rose to 50,304 without dropping to 47,600 first",
+   "closedAt": "2026-12-25T07:30:00Z",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 47600,
+     "lo": 47400
+    }
+   ]
   },
   {
    "n": 6,
@@ -269,7 +313,8 @@
    "result": "غلطة بيانات من كلود، فاتقفلت فورًا",
    "result_en": "A data mistake by Claude, so it was closed at once",
    "learned": "نراجع الشموع قبل ما نسأل أي موديل",
-   "learned_en": "Check the candles before asking any model"
+   "learned_en": "Check the candles before asking any model",
+   "enteredAt": "2026-12-25T08:10:00Z"
   },
   {
    "n": 7,
@@ -312,7 +357,8 @@
    "result": "السعر وصل 0.004074 ورجع لسعر الدخول مع نزول بيتكوين. خسرنا العمولة بس",
    "result_en": "Price reached 0.004074, then came back to entry as Bitcoin fell. Only fees were lost",
    "learned": "الموديل صح في الاتجاه الأول، بس السعر ما وصلش للهدف. صفقة واحدة ما تثبتش حاجة",
-   "learned_en": "The model was right at first, but price never reached the target. One trade proves nothing"
+   "learned_en": "The model was right at first, but price never reached the target. One trade proves nothing",
+   "enteredAt": "2026-12-25T08:10:00Z"
   },
   {
    "n": 8,
@@ -347,7 +393,16 @@
     "from": "2026-12-25T08:10:00Z",
     "until": "2026-12-25T08:10:00Z",
     "closeAt": "2026-12-26T08:07:00Z"
-   }
+   },
+   "final": "win",
+   "net": 1.12,
+   "exit": 49269.6,
+   "enteredAt": "2026-12-25T08:10:00Z",
+   "closedAt": "2026-12-26T11:54:00Z",
+   "result": "السعر نزل زي ما الموديل قال، بس وقت التجربة خلص قبل الهدف",
+   "result_en": "Price fell as the model said, but the test ended before the target",
+   "learned": "ممكن يكون حظ. نفس الموديل خسر 145$ على بيتكوين في اختبار الشهرين",
+   "learned_en": "It may be luck. The same model lost 145$ on Bitcoin in the two-month test"
   },
   {
    "n": 9,
@@ -382,7 +437,23 @@
     "from": "2026-12-25T08:10:00Z",
     "until": "2026-12-25T08:10:00Z",
     "closeAt": "2026-12-26T08:07:00Z"
-   }
+   },
+   "final": "even",
+   "net": -0.13,
+   "exit": 61.84,
+   "enteredAt": "2026-12-25T08:10:00Z",
+   "closedAt": "2026-12-25T22:15:00Z",
+   "result": "السعر طلع لمس الستوب عند سعر الدخول بالظبط، وبعدها نزل من غيرنا. خسرنا العمولة بس",
+   "result_en": "Price rose to touch the stop exactly at entry, then fell without us. Only fees were lost",
+   "learned": "حظ عادي، مش غلطة. لو الستوب ما اتنقلش، كانت هتبقى كسبانة حوالي 3.66$",
+   "learned_en": "Ordinary luck, not a mistake. Without moving the stop it would have been up about 3.66$",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 63.2,
+     "lo": 62.3
+    }
+   ]
   },
   {
    "n": 10,
@@ -417,7 +488,16 @@
     "from": "2026-12-25T08:10:00Z",
     "until": "2026-12-25T08:10:00Z",
     "closeAt": "2026-12-26T08:07:00Z"
-   }
+   },
+   "final": "loss",
+   "net": -0.97,
+   "exit": 3646.08,
+   "enteredAt": "2026-12-25T08:10:00Z",
+   "closedAt": "2026-12-26T11:54:00Z",
+   "result": "السوق نايم في الإجازة، والسعر اتحرك حوالي 5$ بس. نص الخسارة عمولة",
+   "result_en": "The market was quiet over the holiday and price moved only about 5$. Half the loss was fees",
+   "learned": "خسارة عادية. في سوق نايم العمولة بتاخد قد حركة السعر",
+   "learned_en": "An ordinary loss. In a quiet market fees cost as much as the price move"
   },
   {
    "n": 11,
@@ -452,18 +532,26 @@
     "from": "2026-12-25T08:23:00Z",
     "until": "2026-12-25T08:23:00Z",
     "closeAt": "2026-12-26T08:07:00Z"
-   }
+   },
+   "final": "loss",
+   "net": -2.54,
+   "exit": 59.92,
+   "enteredAt": "2026-12-25T08:23:00Z",
+   "closedAt": "2026-12-26T03:50:00Z",
+   "result": "سولانا نزلت بسرعة مع بيتكوين، والإشارة كانت ضعيفة من الأول",
+   "result_en": "Solana fell fast with Bitcoin, and the signal was weak from the start",
+   "learned": "خسارة عادية والقواعد اتنفذت",
+   "learned_en": "An ordinary loss, and the rules were followed"
   },
   {
    "n": 12,
    "sym": "1000PEPEUSDT",
    "coin": "PEPE",
    "side": "long",
-   "entry": 0.00389,
-   "approx": true,
+   "entry": 0.0038778,
    "stop": 0.0038,
-   "target": 0.00416,
-   "qty": 38888.9,
+   "target": 0.0041112,
+   "qty": 44987,
    "forecast": 25,
    "strategy": "(أ) ارتداد من مستوى",
    "strategy_en": "(A) Level bounce",
@@ -494,7 +582,23 @@
     "cancelHi": 0.00407,
     "cancelLo": 0.0038,
     "riskUsd": 3.5
-   }
+   },
+   "final": "even",
+   "net": -0.17,
+   "exit": 0.0038778,
+   "enteredAt": "2026-12-25T21:00:00Z",
+   "closedAt": "2026-12-26T03:30:00Z",
+   "result": "السعر ارتد لـ 0.0039753 فالستوب اتنقل للدخول، وبعدها رجع مع نزول بيتكوين. خسرنا العمولة بس",
+   "result_en": "Price bounced to 0.0039753, so the stop moved to entry, then it came back as Bitcoin fell. Only fees were lost",
+   "learned": "المستوى اشتغل، بس الارتداد كان أقل من الهدف. صفقة واحدة ما تثبتش حاجة",
+   "learned_en": "The level worked, but the bounce was smaller than the target. One trade proves nothing",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.00387,
+     "lo": 0.00381
+    }
+   ]
   },
   {
    "n": 13,
@@ -534,10 +638,45 @@
     "cancelHi": 43.05,
     "cancelLo": 42.3,
     "riskUsd": 3.5
-   }
+   },
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 42.55,
+     "lo": 42.4
+    }
+   ]
   }
  ],
  "lessons": [
+  {
+   "idea": "نظام جديد: فيوتشر يومي برافعة 75x وهامش 10$",
+   "what": "النظام ده ما اتختبرش قبل كده، فهنحسب نتيجته لوحده لحد 23 يناير",
+   "idea_en": "New rules: daily futures at 75x with 10$ margin",
+   "what_en": "These rules are untested, so we count their result separately until 23 January",
+   "at": "2026-12-26T12:12:00Z"
+  },
+  {
+   "idea": "نقل الستوب للدخول حمانا مرة وقطع مكسب مرة",
+   "what": "صفقات 7 و9 و12 خرجت تعادل بعد نقل الستوب. 3 صفقات ما يثبتوش حاجة",
+   "idea_en": "Moving the stop to entry saved us once and cut a win once",
+   "what_en": "Trades 7, 9 and 12 broke even after the stop moved. Three trades prove nothing",
+   "at": "2026-12-26T11:58:00Z"
+  },
+  {
+   "idea": "الخبر فلتر قبل الدخول، ومش سبب دخول لوحده",
+   "what": "مفيش دخول من ساعتين قبل خبر أمريكي كبير لحد ساعة بعده",
+   "idea_en": "News is a filter before entry, not a reason to enter",
+   "what_en": "No entry from 2 hours before a big US release until 1 hour after",
+   "at": "2026-12-25T19:56:00Z"
+  },
+  {
+   "idea": "الستوب الضيق بيكبّر أثر العمولة",
+   "what": "في اختبار 6 شهور: الستوب الضيق خسّر 17.6% من المخاطرة في المتوسط، والواسع 4.1%",
+   "idea_en": "A tight stop makes fees matter more",
+   "what_en": "In a 6-month test a tight stop cost 17.6% of the risk on average, a wide one 4.1%",
+   "at": "2026-12-25T08:25:00Z"
+  },
   {
    "idea": "الموديل رأي بيتسجل، ومش بياخد القرار",
    "what": "جربنا 7 موديلز على شهرين، ومفيش واحد كسب في المجموع",
@@ -593,5 +732,12 @@
    "check_en": "Before every model trade: were the candles compared with the real chart?",
    "at": "2026-12-25T08:25:00Z"
   }
- ]
+ ],
+ "system": "النظام من 26 ديسمبر: فيوتشر 75x وهامش 10$، تداول يومي بس. الستوب من 0.3% لـ 0.5%، والهدف ضعفه، وأقصى مدة 24 ساعة.",
+ "system_en": "Rules from 26 December: 75x futures, 10$ margin, day trades only. Stop 0.3% to 0.5%, target twice the stop, 24 hours at most.",
+ "note": "مفيش صفقات جديدة لحد 27 ديسمبر، لأننا خسرنا 3 مرات ورا بعض.",
+ "note_en": "No new trades until 27 December, after 3 losses in a row.",
+ "noteUntil": "2026-12-26T22:00:00Z",
+ "breakeven": "في نظام الفيوتشر الهدف ضعف الستوب، فمحتاجين نكسب من 40% لـ 44% من الصفقات عشان نتعادل بعد العمولة.",
+ "breakeven_en": "In the futures rules the target is twice the stop, so 40% to 44% wins is break-even after fees."
 }
