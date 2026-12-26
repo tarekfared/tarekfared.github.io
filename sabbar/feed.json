@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:15:00Z",
+ "updatedAt": "2026-12-26T14:13:00Z",
  "balance": 486.04,
  "marks": {
   "1000PEPEUSDT": [
@@ -666,11 +666,13 @@
    "plan": "دخلنا بسعر السوق 1,577.43. الستوب يتنقل للدخول عند 1,585.06. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Entered at market, 1,577.43. The stop moves to entry at 1,585.06. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: الساعة و4 ساعات طالعين، واليومي هابط",
     "السعر ارتد مرتين على فريم الساعة من 1,570.3",
     "شمعة الساعة الأخيرة قفلت طالعة عند 1,578",
     "القيعان بتعلى: 1,555 ثم 1,570 ثم 1,573"
    ],
    "why_en": [
+    "Trend: 1h and 4h up, daily down",
     "Price bounced twice on the 1h chart from 1,570.3",
     "The last 1h candle closed up at 1,578",
     "The lows are rising: 1,555, 1,570, 1,573"
@@ -716,11 +718,13 @@
    "plan": "دخلنا بسعر السوق 0.8062. الستوب يتنقل للدخول عند 0.8095. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Entered at market, 0.8062. The stop moves to entry at 0.8095. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: 4 ساعات طالع، والساعة محايدة، واليومي هابط",
     "منطقة 0.8058 لـ 0.8067 وقفت السعر 5 مرات النهارده",
     "شمعة الساعة قفلت فوقها عند 0.8076",
     "السعر رجع يختبرها من فوق"
    ],
    "why_en": [
+    "Trend: 4h up, 1h neutral, daily down",
     "The 0.8058 to 0.8067 zone stopped price 5 times today",
     "A 1h candle closed above it at 0.8076",
     "Price came back to test it"
@@ -766,11 +770,13 @@
    "plan": "دخلنا بسعر السوق 466.98. الستوب يتنقل للدخول عند 468.96. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Entered at market, 466.98. The stop moves to entry at 468.96. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: الساعة و4 ساعات طالعين، واليومي هابط",
     "ارتد 3 مرات على فريم الساعة من حوالي 465.7",
     "أقوى عملة في المجموعة: نازلة 0.2% بس في اليوم",
     "السعر فوق متوسط 20 ساعة"
    ],
    "why_en": [
+    "Trend: 1h and 4h up, daily down",
     "Bounced 3 times on the 1h chart from about 465.7",
     "The strongest coin in the group: down only 0.2% on the day",
     "Price is above its 20-hour average"
@@ -816,11 +822,13 @@
    "plan": "دخلنا بسعر السوق 0.5715. الستوب يتنقل للدخول عند 0.5692. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Entered at market, 0.5715. The stop moves to entry at 0.5692. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
     "دعم 0.5727 لـ 0.5729 اتكسر لتحت",
     "السعر رجع يختبره 3 مرات واترفض عند 0.5732",
     "عملت قاع أقل النهارده، وبيتكوين ما عملش"
    ],
    "why_en": [
+    "Trend: 1h, 4h and daily all down",
     "Support at 0.5727 to 0.5729 broke down",
     "Price retested it 3 times and was rejected at 0.5732",
     "It made a lower low today while Bitcoin did not"
@@ -866,10 +874,12 @@
    "plan": "أمر معلق عند 7.820، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 7.857. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Limit order at 7.820, cancelled at 10 PM. The stop moves to entry at 7.857. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: محايد على الساعة و4 ساعات، واليومي هابط",
     "منطقة 7.788 لـ 7.801 رفعت السعر 3 مرات على فريم الساعة",
     "شمعة الساعة الأخيرة قفلت طالعة عند 7.828"
    ],
    "why_en": [
+    "Trend: neutral on 1h and 4h, daily down",
     "The 7.788 to 7.801 zone lifted price 3 times on the 1h chart",
     "The last 1h candle closed up at 7.828"
    ],
@@ -892,7 +902,8 @@
     "rr": 2,
     "hours": 24,
     "maxStop": 0.005
-   }
+   },
+   "enteredAt": "2026-12-26T14:10:00Z"
   },
   {
    "n": 19,
@@ -913,10 +924,12 @@
    "plan": "أمر معلق عند 49,390.0، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 49,625.0. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Limit order at 49,390.0, cancelled at 10 PM. The stop moves to entry at 49,625.0. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: 15 دقيقة والساعة و4 ساعات طالعين، واليومي هابط",
     "منطقة 49,167 لـ 49,230 رفعت السعر 3 مرات على فريم الساعة",
     "السعر رجع فوق 49,430 بعد نزلة الظهر لـ 48,618"
    ],
    "why_en": [
+    "Trend: 15m, 1h and 4h up, daily down",
     "The 49,167 to 49,230 zone lifted price 3 times on the 1h chart",
     "Price is back above 49,430 after the noon drop to 48,618"
    ],
@@ -960,11 +973,13 @@
    "plan": "أمر معلق عند 41.98، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 42.17. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Limit order at 41.98, cancelled at 10 PM. The stop moves to entry at 42.17. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: الساعة و4 ساعات طالعين. الدخول عند متوسط 20 ساعة بالظبط",
     "ارتد مرتين على فريم الساعة من 41.83 لـ 41.86",
     "أقوى من بيتكوين النهارده",
     "القيعان بتعلى: 41.60 ثم 41.83 ثم 41.86"
    ],
    "why_en": [
+    "Trend: 1h and 4h up. The entry sits right at the 20-hour average",
     "Bounced twice on the 1h chart from 41.83 to 41.86",
     "Stronger than Bitcoin today",
     "The lows are rising: 41.60, 41.83, 41.86"
@@ -1009,11 +1024,13 @@
    "plan": "أمر معلق عند 0.1273، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 0.1267. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Limit order at 0.1273, cancelled at 10 PM. The stop moves to entry at 0.1267. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
     "منطقة 0.1274 لـ 0.1277 رفضت السعر 4 مرات النهارده",
     "السعر تحت متوسط 20 ساعة و200 ساعة",
     "نازلة 2.6% في اليوم، أضعف من بيتكوين"
    ],
    "why_en": [
+    "Trend: 1h, 4h and daily all down",
     "The 0.1274 to 0.1277 zone rejected price 4 times today",
     "Price is below its 20-hour and 200-hour averages",
     "Down 2.6% on the day, weaker than Bitcoin"
@@ -1058,11 +1075,13 @@
    "plan": "أمر معلق عند 5.730، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 5.703. تتقفل بعد 24 ساعة بالكتير",
    "plan_en": "Limit order at 5.730, cancelled at 10 PM. The stop moves to entry at 5.703. Closed after 24 hours at most",
    "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
     "منطقة 5.734 لـ 5.751 رفضت السعر 4 مرات النهارده",
     "أضعف عملة في المجموعة: نازلة 3.6% في اليوم",
     "السعر تحت متوسط 20 ساعة و200 ساعة"
    ],
    "why_en": [
+    "Trend: 1h, 4h and daily all down",
     "The 5.734 to 5.751 zone rejected price 4 times today",
     "The weakest coin in the group: down 3.6% on the day",
     "Price is below its 20-hour and 200-hour averages"
@@ -1135,7 +1154,12 @@
     "rr": 2,
     "hours": 24,
     "maxStop": 0.005
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-26T14:11:00Z",
+   "result": "اتلغت في المراجعة قبل الدخول: المقاومة اتلمست مرتين بس، والقيعان مش بتنزل، والاتجاه على 4 ساعات مش واضح",
+   "result_en": "Cancelled on review before entry: resistance was touched only twice, the lows are not falling, and the 4h trend is unclear"
   }
  ],
  "lessons": [
@@ -1225,8 +1249,8 @@
  ],
  "system": "النظام من 26 ديسمبر: فيوتشر 75x وهامش 10$، تداول يومي بس. الستوب من 0.3% لـ 0.5%، والهدف ضعفه، وأقصى مدة 24 ساعة.",
  "system_en": "Rules from 26 December: 75x futures, 10$ margin, day trades only. Stop 0.3% to 0.5%, target twice the stop, 24 hours at most.",
- "note": "10 صفقات دخلوا يوم 26 بطلب خاص، فوق حد المخاطرة. لو كلهم خسروا، الخسارة حوالي 41$.",
- "note_en": "10 trades on the 26th were a special request, above the risk limit. If all lose, that is about 41$.",
+ "note": "9 صفقات دخلوا يوم 26 بطلب خاص، فوق حد المخاطرة. لو كلهم خسروا، الخسارة حوالي 37$.",
+ "note_en": "9 trades on the 26th were a special request, above the risk limit. If all lose, that is about 37$.",
  "noteUntil": "2026-12-27T14:10:00Z",
  "breakeven": "في نظام الفيوتشر الهدف ضعف الستوب، فمحتاجين نكسب من 40% لـ 44% من الصفقات عشان نتعادل بعد العمولة.",
  "breakeven_en": "In the futures rules the target is twice the stop, so 40% to 44% wins is break-even after fees."
