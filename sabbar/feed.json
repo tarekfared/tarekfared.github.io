@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:16:00Z",
+ "updatedAt": "2026-12-26T14:18:00Z",
  "balance": 486.04,
  "marks": {
   "1000PEPEUSDT": [
@@ -1076,13 +1076,13 @@
    "plan_en": "Limit order at 5.730, cancelled at 10 PM. The stop moves to entry at 5.703. Closed after 24 hours at most",
    "why": [
     "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
-    "منطقة 5.734 لـ 5.751 رفضت السعر 4 مرات النهارده",
+    "منطقة 5.734 لـ 5.751 رفضت السعر 5 مرات النهارده",
     "أضعف عملة في المجموعة: نازلة 3.6% في اليوم",
     "السعر تحت متوسط 20 ساعة و200 ساعة"
    ],
    "why_en": [
     "Trend: 1h, 4h and daily all down",
-    "The 5.734 to 5.751 zone rejected price 4 times today",
+    "The 5.734 to 5.751 zone rejected price 5 times today",
     "The weakest coin in the group: down 3.6% on the day",
     "Price is below its 20-hour and 200-hour averages"
    ],
