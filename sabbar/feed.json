@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:18:00Z",
+ "updatedAt": "2026-12-26T14:28:00Z",
  "balance": 486.04,
  "marks": {
   "1000PEPEUSDT": [
@@ -41,35 +41,6 @@
   ]
  },
  "trades": [
-  {
-   "n": 1,
-   "sym": "SOLUSDT",
-   "coin": "سولانا",
-   "side": "long",
-   "final": "cancelled",
-   "entry": 57,
-   "stop": 56,
-   "target": 60,
-   "net": 0,
-   "why": [
-    "السعر ارتد من قرب 56.5 يومين ورا بعض"
-   ],
-   "result": "السعر لمس 60 قبل ما ينزل لدخولنا",
-   "strategy": "(أ) ارتداد من مستوى",
-   "at": "2026-12-23T21:25:00Z",
-   "strategy_en": "(A) Level bounce",
-   "why_en": [
-    "Price bounced near 56.5 two days in a row"
-   ],
-   "result_en": "Price touched 60 before it came down to our entry",
-   "closedAt": "2026-12-24T17:00:00Z",
-   "marks": [
-    {
-     "type": "line",
-     "p": 56.5
-    }
-   ]
-  },
   {
    "n": 2,
    "sym": "1000PEPEUSDT",
@@ -121,162 +92,6 @@
      "p1": 0.004151,
      "t2": "2026-12-24T08:00:00Z",
      "p2": 0.003954
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "sym": "SOLUSDT",
-   "coin": "سولانا",
-   "side": "short",
-   "entry": 62.1,
-   "approx": true,
-   "stop": 63.4,
-   "target": 58.2,
-   "qty": 3.85,
-   "forecast": 30,
-   "plan": "ندخل لو شمعة ساعة لمست 62.50 وقفلت تحت 62.20، لحد 26 ديسمبر 10 مساءً",
-   "why": [
-    "المنطقة من 62.3 لـ 63.2 رفضت السعر 4 مرات",
-    "السعر تحت متوسط 200 يوم"
-   ],
-   "weak": "كتر اللمس ممكن يسبق كسر، والقيعان بتعلى",
-   "rule": {
-    "kind": "reject",
-    "from": "2026-12-24T17:00:00Z",
-    "until": "2026-12-26T20:00:00Z",
-    "touch": 62.5,
-    "close": 62.2,
-    "cancelHi": 63.4,
-    "cancelLo": 59.8,
-    "riskUsd": 5
-   },
-   "strategy": "(أ) ارتداد من مستوى",
-   "grade": "مطابقة",
-   "at": "2026-12-24T17:03:00Z",
-   "wrong": "لو طلع 63.40، فوق أعلى قمة هناك",
-   "strategy_en": "(A) Level bounce",
-   "plan_en": "Enter if a 1h candle touches 62.50 and closes below 62.20, until 26 December 10 PM",
-   "why_en": [
-    "The zone from 62.3 to 63.2 rejected price 4 times",
-    "Price is below the 200-day average"
-   ],
-   "weak_en": "Many touches can come before a break, and the lows are rising",
-   "wrong_en": "A rise to 63.40, above the highest high there",
-   "final": "cancelled",
-   "net": 0,
-   "closedAt": "2026-12-24T19:52:00Z",
-   "result": "السعر نزل 59.67 من غير ما يطلع للمقاومة الأول",
-   "result_en": "Price fell to 59.67 without reaching resistance first",
-   "marks": [
-    {
-     "type": "zone",
-     "hi": 63.2,
-     "lo": 62.3
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "sym": "XAUUSDT",
-   "coin": "الدهب",
-   "side": "long",
-   "entry": 3637,
-   "stop": 3623,
-   "target": 3679,
-   "qty": 0.357,
-   "forecast": 25,
-   "strategy": "(أ) ارتداد من مستوى",
-   "grade": "تدريب",
-   "at": "2026-12-24T19:06:00Z",
-   "plan": "ندخل لو شمعة ساعة لمست 3,634 وقفلت فوق 3,635، لحد 25 ديسمبر 10 مساءً",
-   "why": [
-    "منطقة 3,631 لـ 3,635 كانت قمة يوم 23 بالليل، والسعر ارتد منها النهارده",
-    "السعر راجع لها بهدوء بعد صعود من 3,575 لـ 3,668"
-   ],
-   "wrong": "لو نزل 3,623، تحت المنطقة",
-   "weak": "تدريب: المستوى باين على فريم الساعة بس. والاتجاه الكبير هابط، والسيولة قليلة في الكريسماس",
-   "rule": {
-    "kind": "reject",
-    "from": "2026-12-24T20:20:00Z",
-    "until": "2026-12-25T20:00:00Z",
-    "touch": 3634,
-    "close": 3635,
-    "cancelHi": 3667,
-    "cancelLo": 3623,
-    "riskUsd": 5
-   },
-   "strategy_en": "(A) Level bounce",
-   "plan_en": "Enter if a 1h candle touches 3,634 and closes above 3,635, until 25 December 10 PM",
-   "why_en": [
-    "The 3,631 to 3,635 zone was a high on the night of the 23rd, and price bounced from it today",
-    "Price is coming back slowly after a rise from 3,575 to 3,668"
-   ],
-   "wrong_en": "A drop to 3,623, below the zone",
-   "weak_en": "Practice: the level shows on the 1h chart only. The larger trend is down, and liquidity is thin over Christmas",
-   "approx": true,
-   "final": "cancelled",
-   "net": 0,
-   "closedAt": "2026-12-25T20:00:00Z",
-   "result": "الوقت خلص، والسعر ما نزلش لـ 3,634",
-   "result_en": "Time ran out and price never came down to 3,634",
-   "marks": [
-    {
-     "type": "zone",
-     "hi": 3635,
-     "lo": 3631
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "sym": "BTCUSDT",
-   "coin": "بيتكوين",
-   "side": "long",
-   "entry": 47750,
-   "approx": true,
-   "stop": 47050,
-   "target": 49850,
-   "qty": 0.00714,
-   "forecast": 25,
-   "strategy": "(أ) ارتداد من مستوى",
-   "strategy_en": "(A) Level bounce",
-   "grade": "تدريب",
-   "at": "2026-12-24T19:57:00Z",
-   "plan": "ندخل لو شمعة ساعة لمست 47,600 وقفلت فوق 47,650، لحد 25 ديسمبر 10 مساءً",
-   "plan_en": "Enter if a 1h candle touches 47,600 and closes above 47,650, until 25 December 10 PM",
-   "why": [
-    "منطقة 47,400 لـ 47,600 رفضت السعر من تحت 3 مرات، واتكسرت لفوق يوم 24",
-    "السعر نازل بسرعة، فبنستنى شمعة رفض قبل ما ندخل"
-   ],
-   "why_en": [
-    "The 47,400 to 47,600 zone rejected price from below 3 times, then broke upward on the 24th",
-    "Price is falling fast, so we wait for a rejection candle before entering"
-   ],
-   "wrong": "لو نزل 47,050، تحت المنطقة",
-   "wrong_en": "A drop to 47,050, below the zone",
-   "weak": "تدريب: المستوى لسه ما اتجربش كدعم. والاتجاه اليومي هابط، ومعانا شراء PEPE اللي بيمشي مع بيتكوين",
-   "weak_en": "Practice: the level has not been tested as support yet. The daily trend is down, and we already hold PEPE, which moves with Bitcoin",
-   "rule": {
-    "kind": "reject",
-    "from": "2026-12-24T20:00:00Z",
-    "until": "2026-12-25T20:00:00Z",
-    "touch": 47600,
-    "close": 47650,
-    "cancelHi": 49950,
-    "cancelLo": 47050,
-    "riskUsd": 5
-   },
-   "final": "cancelled",
-   "net": 0,
-   "result": "السعر طلع لحد 50,304 من غير ما ينزل لـ 47,600 الأول",
-   "result_en": "Price rose to 50,304 without dropping to 47,600 first",
-   "closedAt": "2026-12-25T07:30:00Z",
-   "marks": [
-    {
-     "type": "zone",
-     "hi": 47600,
-     "lo": 47400
     }
    ]
   },
@@ -686,6 +501,18 @@
      "type": "zone",
      "hi": 1571,
      "lo": 1570.3
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 1570.33,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 1570.38,
+     "s": "l"
     }
    ],
    "rule": {
@@ -738,6 +565,36 @@
      "type": "zone",
      "hi": 0.8067,
      "lo": 0.8058
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T07:00:00Z",
+     "p": 0.8066,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T08:00:00Z",
+     "p": 0.8058,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T09:00:00Z",
+     "p": 0.8059,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T10:00:00Z",
+     "p": 0.8067,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 0.8066,
+     "s": "h"
     }
    ],
    "rule": {
@@ -790,6 +647,24 @@
      "type": "zone",
      "hi": 466.0,
      "lo": 465.5
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 465.68,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 465.85,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 466.31,
+     "s": "l"
     }
    ],
    "rule": {
@@ -842,6 +717,18 @@
      "type": "zone",
      "hi": 0.5731,
      "lo": 0.5727
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 0.5726,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 0.5732,
+     "s": "h"
     }
    ],
    "rule": {
@@ -892,6 +779,24 @@
      "type": "zone",
      "hi": 7.801,
      "lo": 7.788
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 7.799,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 7.788,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 7.8,
+     "s": "l"
     }
    ],
    "rule": {
@@ -942,6 +847,24 @@
      "type": "zone",
      "hi": 49230,
      "lo": 49167
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 49193,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 49167,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 49230,
+     "s": "l"
     }
    ],
    "rule": {
@@ -993,6 +916,18 @@
      "type": "zone",
      "hi": 41.87,
      "lo": 41.83
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 41.83,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 41.86,
+     "s": "l"
     }
    ],
    "rule": {
@@ -1044,6 +979,30 @@
      "type": "zone",
      "hi": 0.1277,
      "lo": 0.1274
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T09:00:00Z",
+     "p": 0.1277,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T10:00:00Z",
+     "p": 0.1276,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 0.1276,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 0.1275,
+     "s": "h"
     }
    ],
    "rule": {
@@ -1095,6 +1054,36 @@
      "type": "zone",
      "hi": 5.751,
      "lo": 5.734
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T09:00:00Z",
+     "p": 5.751,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T10:00:00Z",
+     "p": 5.739,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 5.749,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 5.734,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 5.741,
+     "s": "h"
     }
    ],
    "rule": {
@@ -1108,61 +1097,428 @@
    }
   },
   {
-   "n": 23,
-   "sym": "DOGEUSDT",
-   "coin": "دوج كوين",
+   "n": 24,
+   "sym": "HYPEUSDT",
+   "coin": "هايبرليكويد",
+   "side": "long",
+   "entry": 69.53,
+   "stop": 69.2,
+   "target": 70.19,
+   "qty": 10.78671077,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:25:00Z",
+   "plan": "أمر معلق عند 69.530، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 69.860. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 69.530, cancelled at 10 PM. The stop moves to entry at 69.860. Closed after 24 hours at most",
+   "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم طالعين",
+    "قمة 69.50 لـ 69.59 اتلمست مرتين، وشمعة الساعة قفلت فوقها عند 69.80",
+    "بنستنى السعر يرجع يختبرها من فوق"
+   ],
+   "why_en": [
+    "Trend: 1h, 4h and daily all up",
+    "The 69.50 to 69.59 high was touched twice, then a 1h candle closed above it at 69.80",
+    "We wait for price to come back and test it"
+   ],
+   "wrong": "لو نزل 69.20، تحت قاع آخر ساعة",
+   "wrong_en": "A drop to 69.20, below the last 1h low",
+   "weak": "مقاومة عند 70.10 قبل الهدف بشوية",
+   "weak_en": "Resistance at 70.10 comes just before the target",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 69.59,
+     "lo": 69.5
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T10:00:00Z",
+     "p": 69.592,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 69.5,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:25:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 25,
+   "sym": "BCHUSDT",
+   "coin": "بيتكوين كاش",
+   "side": "long",
+   "entry": 185.2,
+   "stop": 184.35,
+   "target": 186.9,
+   "qty": 4.04967603,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "تدريب",
+   "at": "2026-12-26T14:25:00Z",
+   "plan": "أمر معلق عند 185.20، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 186.05. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 185.20, cancelled at 10 PM. The stop moves to entry at 186.05. Closed after 24 hours at most",
+   "why": [
+    "الاتجاه: الساعة و4 ساعات طالعين، واليومي محايد",
+    "منطقة 184.44 لـ 184.99 رفعت السعر 3 مرات على فريم الساعة",
+    "السعر فوق متوسط 50 ساعة"
+   ],
+   "why_en": [
+    "Trend: 1h and 4h up, daily neutral",
+    "The 184.44 to 184.99 zone lifted price 3 times on the 1h chart",
+    "Price is above its 50-hour average"
+   ],
+   "wrong": "لو نزل 184.35، تحت القيعان دي",
+   "wrong_en": "A drop to 184.35, below those lows",
+   "weak": "فيه مقاومة عند 186.45 قبل الهدف",
+   "weak_en": "Resistance at 186.45 comes before the target",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 184.99,
+     "lo": 184.44
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 184.44,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 184.45,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 184.99,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:25:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 26,
+   "sym": "APTUSDT",
+   "coin": "أبتوس",
    "side": "short",
-   "entry": 0.0494,
-   "stop": 0.04962,
-   "target": 0.04896,
-   "qty": 15182.18623482,
+   "entry": 0.3448,
+   "stop": 0.3463,
+   "target": 0.3418,
+   "qty": 2175.17401392,
    "lev": 75,
    "margin": 10,
    "forecast": 33,
    "strategy": "(أ) ارتداد من مستوى",
    "strategy_en": "(A) Level bounce",
    "grade": "مطابقة",
-   "at": "2026-12-26T14:08:00Z",
-   "plan": "أمر معلق عند 0.04940، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 0.04918. تتقفل بعد 24 ساعة بالكتير",
-   "plan_en": "Limit order at 0.04940, cancelled at 10 PM. The stop moves to entry at 0.04918. Closed after 24 hours at most",
+   "at": "2026-12-26T14:25:00Z",
+   "plan": "أمر معلق عند 0.3448، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 0.3433. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 0.3448, cancelled at 10 PM. The stop moves to entry at 0.3433. Closed after 24 hours at most",
    "why": [
-    "السعر اترفض مرتين على فريم الساعة من 0.04946",
-    "دعم إمبارح 0.04947 اتكسر وبقى مقاومة",
-    "السعر تحت متوسط 20 ساعة"
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
+    "منطقة 0.3451 لـ 0.3458 رفضت السعر 3 مرات على فريم الساعة",
+    "نازلة 2.8% في اليوم، أضعف من بيتكوين"
    ],
    "why_en": [
-    "Price was rejected twice on the 1h chart from 0.04946",
-    "Yesterday's support at 0.04947 broke and became resistance",
-    "Price is below its 20-hour average"
+    "Trend: 1h, 4h and daily all down",
+    "The 0.3451 to 0.3458 zone rejected price 3 times on the 1h chart",
+    "Down 2.8% on the day, weaker than Bitcoin"
    ],
-   "wrong": "لو طلع 0.04962، فوق الرفض",
-   "wrong_en": "A rise to 0.04962, above the rejection",
-   "weak": "القيعان مش بتنزل، فالمقاومة ممكن تتكسر",
-   "weak_en": "The lows are not falling, so resistance may break",
+   "wrong": "لو طلع 0.3463، فوق القمم دي",
+   "wrong_en": "A rise to 0.3463, above those highs",
+   "weak": "السعر لازم يطلع 0.4% الأول، والهدف قريب من قاع النهارده",
+   "weak_en": "Price must first rise 0.4%, and the target is near today's low",
    "marks": [
     {
      "type": "zone",
-     "hi": 0.04948,
-     "lo": 0.04944
+     "hi": 0.3458,
+     "lo": 0.3451
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T08:00:00Z",
+     "p": 0.3455,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 0.3457,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 0.3458,
+     "s": "h"
     }
    ],
    "rule": {
     "kind": "limit",
-    "from": "2026-12-26T14:08:00Z",
+    "from": "2026-12-26T14:25:00Z",
     "until": "2026-12-26T20:00:00Z",
     "notional": 750,
     "rr": 2,
     "hours": 24,
     "maxStop": 0.005
-   },
-   "final": "cancelled",
-   "net": 0,
-   "closedAt": "2026-12-26T14:11:00Z",
-   "result": "اتلغت في المراجعة قبل الدخول: المقاومة اتلمست مرتين بس، والقيعان مش بتنزل، والاتجاه على 4 ساعات مش واضح",
-   "result_en": "Cancelled on review before entry: resistance was touched only twice, the lows are not falling, and the 4h trend is unclear"
+   }
+  },
+  {
+   "n": 27,
+   "sym": "ETCUSDT",
+   "coin": "إيثريوم كلاسيك",
+   "side": "short",
+   "entry": 4.9,
+   "stop": 4.921,
+   "target": 4.858,
+   "qty": 153.06122449,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:25:00Z",
+   "plan": "أمر معلق عند 4.900، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 4.879. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 4.900, cancelled at 10 PM. The stop moves to entry at 4.879. Closed after 24 hours at most",
+   "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
+    "منطقة 4.901 لـ 4.909 رفضت السعر 5 مرات النهارده",
+    "متوسط 20 ساعة عند 4.916 فوق الدخول على طول، والستوب فوقه"
+   ],
+   "why_en": [
+    "Trend: 1h, 4h and daily all down",
+    "The 4.901 to 4.909 zone rejected price 5 times today",
+    "The 20-hour average at 4.916 sits just above the entry, and the stop is above it"
+   ],
+   "wrong": "لو طلع 4.921، فوق القمم والمتوسط",
+   "wrong_en": "A rise to 4.921, above the highs and the average",
+   "weak": "المستوى اتلمس كتير، وده ممكن يسبق كسر",
+   "weak_en": "The level was touched many times, which can come before a break",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 4.909,
+     "lo": 4.901
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T04:00:00Z",
+     "p": 4.908,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T05:00:00Z",
+     "p": 4.909,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T10:00:00Z",
+     "p": 4.902,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 4.907,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 4.907,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:25:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 28,
+   "sym": "DOTUSDT",
+   "coin": "بولكادوت",
+   "side": "short",
+   "entry": 0.5397,
+   "stop": 0.5422,
+   "target": 0.5347,
+   "qty": 1389.66092273,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(أ) ارتداد من مستوى",
+   "strategy_en": "(A) Level bounce",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:25:00Z",
+   "plan": "أمر معلق عند 0.5397، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 0.5372. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 0.5397, cancelled at 10 PM. The stop moves to entry at 0.5372. Closed after 24 hours at most",
+   "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
+    "منطقة 0.5402 لـ 0.5412 رفضت السعر 4 مرات النهارده",
+    "أضعف عملة في اللي بصيت عليهم: نازلة 4% في اليوم"
+   ],
+   "why_en": [
+    "Trend: 1h, 4h and daily all down",
+    "The 0.5402 to 0.5412 zone rejected price 4 times today",
+    "The weakest coin I looked at: down 4% on the day"
+   ],
+   "wrong": "لو طلع 0.5422، فوق أعلى رفض",
+   "wrong_en": "A rise to 0.5422, above the highest rejection",
+   "weak": "نزلت كتير، وممكن ترتد بسرعة",
+   "weak_en": "It already fell a lot and may bounce fast",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.5412,
+     "lo": 0.5402
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T08:00:00Z",
+     "p": 0.5419,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 0.5403,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T12:00:00Z",
+     "p": 0.5402,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T13:00:00Z",
+     "p": 0.5412,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:25:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
+  },
+  {
+   "n": 29,
+   "sym": "NEARUSDT",
+   "coin": "نير",
+   "side": "short",
+   "entry": 2.228,
+   "stop": 2.239,
+   "target": 2.206,
+   "qty": 336.62477558,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 33,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-26T14:25:00Z",
+   "plan": "أمر معلق عند 2.228، يتلغي 10 مساءً. الستوب يتنقل للدخول عند 2.217. تتقفل بعد 24 ساعة بالكتير",
+   "plan_en": "Limit order at 2.228, cancelled at 10 PM. The stop moves to entry at 2.217. Closed after 24 hours at most",
+   "why": [
+    "الاتجاه: الساعة و4 ساعات واليومي كلهم هابطين",
+    "دعم 2.226 لـ 2.229 اتلمس 3 مرات وبعدين اتكسر بقفلة ساعة عند 2.218",
+    "القمم بتنزل: 2.285 ثم 2.248 ثم 2.237"
+   ],
+   "why_en": [
+    "Trend: 1h, 4h and daily all down",
+    "Support at 2.226 to 2.229 held 3 times, then broke with a 1h close at 2.218",
+    "The highs are falling: 2.285, 2.248, 2.237"
+   ],
+   "wrong": "لو طلع 2.239، فوق آخر رفض",
+   "wrong_en": "A rise to 2.239, above the last rejection",
+   "weak": "من العملات القليلة اللي كسبت في 2026، والمشترين ممكن يرجعوا",
+   "weak_en": "One of the few coins that gained in 2026, so buyers may return",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 2.229,
+     "lo": 2.226
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T08:00:00Z",
+     "p": 2.229,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T09:00:00Z",
+     "p": 2.226,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T11:00:00Z",
+     "p": 2.226,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "limit",
+    "from": "2026-12-26T14:25:00Z",
+    "until": "2026-12-26T20:00:00Z",
+    "notional": 750,
+    "rr": 2,
+    "hours": 24,
+    "maxStop": 0.005
+   }
   }
  ],
  "lessons": [
+  {
+   "idea": "كل دخول لازم يبقى له سبب واستراتيجية وتحليل فني",
+   "what": "6 صفقات قديمة دخلت برأي موديل بس، وخسرت 3.00$ في المجموع. من النهارده اللي ما يعدّيش القايمة ما يدخلش",
+   "idea_en": "Every entry needs a reason, a strategy and technical analysis",
+   "what_en": "Six older trades went in on a model's opinion alone and lost 3.00$ in total. From today, what fails the checklist does not go in",
+   "at": "2026-12-26T14:20:00Z"
+  },
   {
    "idea": "نظام جديد: فيوتشر يومي برافعة 75x وهامش 10$",
    "what": "النظام ده ما اتختبرش قبل كده، فهنحسب نتيجته لوحده لحد 23 يناير",
@@ -1224,34 +1580,82 @@
  "mistakes": [
   {
    "what": "دخول عكس حركة سريعة من غير شمعة رفض",
-   "check": "قبل كل صفقة: السعر وصل للمستوى بسرعة؟ لو أه، نستنى شمعة ساعة ترفض وتقفل",
+   "check": "السعر وصل للمستوى بسرعة؟ لو أه، نستنى شمعة ساعة ترفض وتقفل",
    "again": 1,
    "what_en": "Entering against a fast move without a rejection candle",
-   "check_en": "Before every trade: did price reach the level fast? If yes, wait for a 1h candle that rejects and closes",
-   "at": "2026-12-24T18:00:00Z"
+   "check_en": "Did price reach the level fast? If yes, wait for a 1h candle that rejects and closes",
+   "at": "2026-12-26T14:25:00Z"
   },
   {
    "what": "بيع عند مقاومة من غير ما نبص على القيعان",
-   "check": "قبل كل صفقة: المستوى اتلمس كام مرة؟ والقيعان أو القمم بتضغط عليه؟",
+   "check": "المستوى اتلمس كام مرة؟ والقيعان أو القمم بتضغط عليه؟",
    "again": 0,
    "what_en": "Selling at resistance without looking at the lows",
-   "check_en": "Before every trade: how many times was the level touched? Are the lows or highs pressing on it?",
-   "at": "2026-12-24T18:00:00Z"
+   "check_en": "How many touches? Are the lows or highs pressing on the level?",
+   "at": "2026-12-26T14:25:00Z"
   },
   {
    "what": "دخول ببيانات من غير مراجعة",
-   "check": "قبل كل صفقة موديل: الشموع اللي الموديل شافها اتقارنت بالشارت الحقيقي؟",
+   "check": "الشموع اترسمت واتقارنت بالشارت الحقيقي؟",
    "again": 0,
-   "what_en": "Entering on data that was not checked",
-   "check_en": "Before every model trade: were the candles compared with the real chart?",
-   "at": "2026-12-25T08:25:00Z"
+   "what_en": "Entering on unchecked data",
+   "check_en": "Were the candles drawn and compared with the real chart?",
+   "at": "2026-12-26T14:25:00Z"
+  },
+  {
+   "what": "صفقتين عكس بعض على نفس العملة",
+   "check": "فيه صفقة مفتوحة أو معلقة عكسها على نفس العملة؟ لو أه، ما ندخلش",
+   "again": 0,
+   "what_en": "Two opposite trades on the same coin",
+   "check_en": "Is there an open or pending trade the other way? If yes, no entry",
+   "at": "2026-12-26T14:25:00Z"
+  },
+  {
+   "what": "دخول برأي موديل بس، من غير سبب من الشارت",
+   "check": "الصفقة ماشية على استراتيجية وليها أسباب باينة على الشارت؟ لو لأ، ما ندخلش",
+   "again": 0,
+   "what_en": "Entering on a model's opinion with no chart reason",
+   "check_en": "Does it follow a strategy with reasons visible on the chart? If not, no entry",
+   "at": "2026-12-26T14:25:00Z"
+  },
+  {
+   "what": "دخول في سوق نايم",
+   "check": "حركة آخر 24 ساعة أكبر من المسافة للهدف؟ لو لأ، ما ندخلش",
+   "again": 0,
+   "what_en": "Entering a sleeping market",
+   "check_en": "Is the last 24h range bigger than the distance to target? If not, no entry",
+   "at": "2026-12-26T14:25:00Z"
+  },
+  {
+   "what": "شراء أو بيع عملة وبيتكوين ماشي عكسنا",
+   "check": "بيتكوين على 15 دقيقة والساعة ماشي عكس الصفقة؟ لو أه، نستنى لحد ما يهدى",
+   "again": 0,
+   "what_en": "Trading a coin while Bitcoin moves against us",
+   "check_en": "Is Bitcoin moving against the trade on 15m and 1h? If yes, wait for calm",
+   "at": "2026-12-26T14:25:00Z"
   }
  ],
  "system": "النظام من 26 ديسمبر: فيوتشر 75x وهامش 10$، تداول يومي بس. الستوب من 0.3% لـ 0.5%، والهدف ضعفه، وأقصى مدة 24 ساعة.",
  "system_en": "Rules from 26 December: 75x futures, 10$ margin, day trades only. Stop 0.3% to 0.5%, target twice the stop, 24 hours at most.",
- "note": "9 صفقات دخلوا يوم 26 بطلب خاص، فوق حد المخاطرة. لو كلهم خسروا، الخسارة حوالي 37$.",
- "note_en": "9 trades on the 26th were a special request, above the risk limit. If all lose, that is about 37$.",
+ "note": "صفقات 26 ديسمبر الزيادة بطلب خاص، فوق حد المخاطرة. لو كلها خسرت، حوالي 62$.",
+ "note_en": "The extra trades of 26 December were a special request, above the risk limit. If all lose, that is about 62$.",
  "noteUntil": "2026-12-27T14:10:00Z",
  "breakeven": "في نظام الفيوتشر الهدف ضعف الستوب، فمحتاجين نكسب من 40% لـ 44% من الصفقات عشان نتعادل بعد العمولة.",
- "breakeven_en": "In the futures rules the target is twice the stop, so 40% to 44% wins is break-even after fees."
+ "breakeven_en": "In the futures rules the target is twice the stop, so 40% to 44% wins is break-even after fees.",
+ "rules": [
+  "استراتيجية واضحة: ارتداد من مستوى، أو كسر وريتيست، أو كسر أعلى أو أقل سعر في 20 ساعة",
+  "الاتجاه على الساعة و4 ساعات واليومي مكتوب مع الصفقة",
+  "المستوى اتلمس مرتين على الأقل على فريم الساعة",
+  "الستوب ورا المستوى، من 0.3% لـ 0.5%، والهدف ضعفه",
+  "حالة بيتكوين والأخبار اتراجعت",
+  "جدول الغلطات اتقرا قبل الدخول، مش بعده"
+ ],
+ "rules_en": [
+  "A clear strategy: level bounce, break and retest, or a 20-hour high or low break",
+  "The trend on 1h, 4h and daily is written with the trade",
+  "The level was touched at least twice on the 1h chart",
+  "The stop sits behind the level, 0.3% to 0.5%, and the target is twice that",
+  "Bitcoin and the news were checked",
+  "The mistakes list was read before entry, not after"
+ ]
 }
