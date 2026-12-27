@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:21:00Z",
+ "updatedAt": "2026-12-27T14:42:00Z",
  "balance": 439.59,
  "marks": {
   "1000PEPEUSDT": [
@@ -4120,6 +4120,13 @@
  ],
  "lessons": [
   {
+   "idea": "خط العملة نفسها بيفرق في الدخول بسعر السوق",
+   "what": "جربناه على سنتين و10 عملات، بخسارة 3$ للصفقة. لما خط العملة عكس الصفقة على الساعة أو 4 ساعات، المتوسط خسارة 0.14$ للصفقة. ولما مش عكسها، المتوسط ربح 0.13$. من دلوقتي مش هندخل بسعر السوق وخط العملة عكسنا. وفي دخول الكسر الفرق صغير، فسايبينه زي ما هو",
+   "idea_en": "The coin's own line matters for market entries",
+   "what_en": "We tested it on two years and 10 coins, risking 3$ a trade. With the coin's line against the trade on the 1h or 4h, the average trade lost 0.14$. Otherwise it made 0.13$. From now on, no market entry against the coin's line. For breakouts the difference is small, so they stay as they are",
+   "at": "2026-12-27T14:42:00Z"
+  },
+  {
    "idea": "الوصول لـ 1,000$ في شهر محتاج حظ كبير",
    "what": "جربنا الخطة على كل 27 يوم في آخر سنتين. بخسارة 3$ للصفقة، ولا مرة وصلت 1,000$، وأحسن نتيجة 721$. وبخسارة 20$ وصلت 9% من المرات، ونص المرات تقريبًا خلصت تحت 410$",
    "idea_en": "Reaching 1,000$ in a month needs a lot of luck",
@@ -4301,7 +4308,7 @@
  "breakeven_en": "A loss on 12x is about 3.12$. If we reach 2% and price comes back, we keep about 1.68$, and at 5% about 5.28$. So we need to win more than half, or have a few trades that run far.",
  "rules": [
   "أول حاجة خط بيتكوين (آخر قاعين أو قمتين) على الساعة و4 ساعات. لو واحد منهم عكس الصفقة، ما ندخلش",
-  "اتجاه العملة نفسها واحد على 4 ساعات و20 يوم، وبيتكوين على الساعة ماشي معاه",
+  "اتجاه العملة نفسها واحد على 4 ساعات و20 يوم، وبيتكوين على الساعة ماشي معاه، وفي الدخول بسعر السوق خط العملة نفسها كمان مش عكسنا",
   "حركة العملة 0.9% أو أكتر في الساعة، عشان الهدف 2% يبقى ممكن",
   "شراء: كسر أعلى سعر في 20 ساعة بقفلة ساعة. بيع: كسر أقل سعر، أو رجوع للمستوى بعد كسره",
   "المستوى اتلمس مرتين على الأقل على فريم الساعة",
@@ -4311,7 +4318,7 @@
  ],
  "rules_en": [
   "First, the Bitcoin trendline (last two lows or highs) on the 1h and 4h. If either is against the trade, no entry",
-  "The coin's own 4-hour and 20-day trends agree, and Bitcoin on the 1h goes the same way",
+  "The coin's own 4-hour and 20-day trends agree, and Bitcoin on the 1h goes the same way. For market entries, the coin's own line is not against us either",
   "The coin moves 0.9% or more an hour, so a 2% goal is possible",
   "Long: a 1h close above the 20-hour high. Short: a break of the 20-hour low, or a retest after it",
   "The level was touched at least twice on the 1h chart",
