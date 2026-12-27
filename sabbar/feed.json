@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T14:42:00Z",
- "balance": 439.59,
+ "updatedAt": "2026-12-27T17:25:00Z",
+ "balance": 440.73,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -3523,11 +3523,11 @@
    "sym": "AEROUSDT",
    "coin": "إيرودروم",
    "side": "long",
-   "entry": 0.4151,
+   "entry": 0.4153,
    "approx": true,
-   "stop": 0.4047,
-   "target": 0.4234,
-   "qty": 289.086967,
+   "stop": 0.4049,
+   "target": 0.4236,
+   "qty": 288.947749,
    "lev": 12,
    "margin": 10,
    "forecast": 50,
@@ -3596,7 +3596,8 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T08:10:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T16:00:00Z"
   },
   {
    "n": 54,
@@ -4036,7 +4037,15 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T14:18:00Z"
-   }
+   },
+   "final": "win",
+   "net": 1.14,
+   "exit": 0.00321,
+   "closedAt": "2026-12-27T15:31:00Z",
+   "result": "طلعت لـ 0.003229 (2.6%)، فالستوب اتنقل لمكسب 2%، ورجعت لمسته. بعدها كملت لحد 0.00335 من غيرنا",
+   "result_en": "It rose to 0.003229 (2.6%), so the stop moved to 2% profit, and price came back to it. Then it ran to 0.00335 without us",
+   "learned": "الستوب اللي ماشي ورا السعر بـ 0.5% بيحفظ المكسب، بس في عملة سريعة بيخرجنا بدري",
+   "learned_en": "A stop 0.5% behind the price keeps the gain, but in a fast coin it takes us out early"
   },
   {
    "n": 60,
@@ -4299,20 +4308,20 @@
    "at": "2026-12-26T23:15:00Z"
   }
  ],
- "system": "هامش 10$ وتداول يومي بس، والخسارة ثابتة حوالي 3$. من صفقة 52: رافعة 12x وستوب 2.5%، والستوب يمشي ورا السعر من أول مكسب 2%. صفقات 47 لـ 51 لسه على 75x وستوب 0.4%، عشان نقارن.",
- "system_en": "10$ margin and day trades only, with a fixed loss of about 3$. From trade 52: 12x leverage and a 2.5% stop, and the stop follows the price once profit reaches 2%. Trades 47 to 51 stay on 75x with a 0.4% stop, so we can compare.",
- "note": "خط بيتكوين طالع على الساعة و4 ساعات، بس السعر قريب من خط الـ 4 ساعات (49,685). لو قفل 6 بالليل تحته، نلغي أوامر الشراء اللي لسه مستنية.",
- "note_en": "The Bitcoin line is up on the 1h and 4h, but price is close to the 4h line (49,685). If it closes below it at 6 PM, the buy orders still waiting are cancelled.",
+ "system": "هامش 10$ وتداول يومي بس. من صفقة 61: رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. صفقات 52 لـ 60 تفضل على 12x وستوب 2.5% زي ما دخلت.",
+ "system_en": "10$ margin and day trades only. From trade 61: 75x leverage and a 0.4% stop, with a loss of about 3.75$. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Trades 52 to 60 stay on 12x with a 2.5% stop, as they were opened.",
+ "note": "بيتكوين قفل 6 بالليل على 49,918، فوق خط الـ 4 ساعات (49,685). فأوامر الشراء لسه شغالة لحد 10 بالليل.",
+ "note_en": "Bitcoin closed at 49,918 at 6 PM, above the 4h line (49,685). So the buy orders stay on until 10 PM.",
  "noteUntil": "2026-12-27T20:00:00Z",
- "breakeven": "خسارة الصفقة على 12x حوالي 3.12$. لو كسبنا 2% ورجعنا، نحفظ حوالي 1.68$، ولو 5% نحفظ حوالي 5.28$. فلازم نكسب أكتر من نص الصفقات، أو كام صفقة تمشي بعيد.",
- "breakeven_en": "A loss on 12x is about 3.12$. If we reach 2% and price comes back, we keep about 1.68$, and at 5% about 5.28$. So we need to win more than half, or have a few trades that run far.",
+ "breakeven": "من صفقة 61، الخسارة على 75x حوالي 3.75$. لو كسبنا 1% ورجعنا، نحفظ حوالي 3$، ولو 2% نحفظ حوالي 10.5$. فلازم نكسب أكتر من نص الصفقات، أو كام صفقة تمشي بعيد.",
+ "breakeven_en": "From trade 61, a loss on 75x is about 3.75$. If we reach 1% and price comes back, we keep about 3$, and at 2% about 10.5$. So we need to win more than half, or have a few trades that run far.",
  "rules": [
   "أول حاجة خط بيتكوين (آخر قاعين أو قمتين) على الساعة و4 ساعات. لو واحد منهم عكس الصفقة، ما ندخلش",
   "اتجاه العملة نفسها واحد على 4 ساعات و20 يوم، وبيتكوين على الساعة ماشي معاه، وفي الدخول بسعر السوق خط العملة نفسها كمان مش عكسنا",
   "حركة العملة 0.9% أو أكتر في الساعة، عشان الهدف 2% يبقى ممكن",
   "شراء: كسر أعلى سعر في 20 ساعة بقفلة ساعة. بيع: كسر أقل سعر، أو رجوع للمستوى بعد كسره",
   "المستوى اتلمس مرتين على الأقل على فريم الساعة",
-  "الستوب 2.5% ورافعة 12x. لو كسبنا 2% نحفظ 1.5%، وبعدها كل 0.5% نحفظ 0.5% كمان",
+  "من صفقة 61: الستوب 0.4% ورافعة 75x. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، وبعدها كل 0.5% نحفظ 0.5% كمان",
   "الأخبار وجدول الغلطات اتراجعوا قبل الدخول، مش بعده",
   "العدد مفتوح، بس لو كله خسر الرصيد يفضل فوق 400$"
  ],
@@ -4322,7 +4331,7 @@
   "The coin moves 0.9% or more an hour, so a 2% goal is possible",
   "Long: a 1h close above the 20-hour high. Short: a break of the 20-hour low, or a retest after it",
   "The level was touched at least twice on the 1h chart",
-  "A 2.5% stop and 12x leverage. At 2% profit we keep 1.5%, then 0.5% more for every 0.5%",
+  "From trade 61: a 0.4% stop and 75x leverage. At 1% profit we keep 0.5%, at 2% we keep 1.5%, then 0.5% more for every 0.5%",
   "News and the mistakes list were checked before entry, not after",
   "No limit on the number, but if everything loses the balance stays above 400$"
  ],
