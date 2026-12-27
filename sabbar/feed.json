@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:16:00Z",
+ "updatedAt": "2026-12-27T14:19:00Z",
  "balance": 439.59,
  "marks": {
   "1000PEPEUSDT": [
@@ -3958,6 +3958,164 @@
     },
     "trailFrom": "2026-12-27T14:16:00Z"
    }
+  },
+  {
+   "n": 59,
+   "sym": "PUMPUSDT",
+   "coin": "بمب",
+   "side": "long",
+   "entry": 0.003147,
+   "stop": 0.003068,
+   "target": 0.00321,
+   "qty": 19065.77693,
+   "lev": 12,
+   "margin": 5,
+   "forecast": 50,
+   "strategy": "(د) مع الاتجاه بسعر السوق",
+   "strategy_en": "(D) With the trend, at market",
+   "grade": "تدريب",
+   "at": "2026-12-27T14:18:00Z",
+   "enteredAt": "2026-12-27T14:18:00Z",
+   "plan": "دخلنا بسعر السوق 0.003147. الستوب 2.5% من الدخول. لو كسبنا 2% نحفظ 1.5%، ولو 3% نحفظ 2.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. الحجم نص العادي لأن الطريقة تحت التجربة",
+   "plan_en": "Entered at market, 0.003147. Stop 2.5% from entry. At 2% profit we keep 1.5%, at 3% we keep 2.5%, and so on. Closed after 24 hours at most. Half the usual size, because this method is on trial",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "منطقة 0.003086 لـ 0.003099 رفعت السعر 4 مرات على فريم الساعة",
+    "أعلى بـ 36% من سعرها من 20 يوم"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "The 0.003086 to 0.003099 zone lifted price 4 times on the 1h chart",
+    "36% above its price 20 days ago"
+   ],
+   "wrong": "لو نزلت 2.5% تحت سعر الدخول، يعني تحت المنطقة دي",
+   "wrong_en": "A 2.5% drop below the entry, which is under this zone",
+   "weak": "خسرنا عليها الضهر في صفقة 47، وفيه مقاومة قريبة عند 0.003169",
+   "weak_en": "We lost on it at noon in trade 47, and resistance is close at 0.003169",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.003099,
+     "lo": 0.003086
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T02:00:00Z",
+     "p": 0.003097,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T03:00:00Z",
+     "p": 0.003094,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T05:00:00Z",
+     "p": 0.003086,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T13:00:00Z",
+     "p": 0.003096,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "market",
+    "stopPct": 0.025,
+    "from": "2026-12-27T14:18:00Z",
+    "until": "2026-12-27T14:18:00Z",
+    "notional": 60,
+    "hours": 24,
+    "trail": {
+     "from": 0.02,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T14:18:00Z"
+   }
+  },
+  {
+   "n": 60,
+   "sym": "ZECUSDT",
+   "coin": "زي كاش",
+   "side": "long",
+   "entry": 806.14,
+   "stop": 785.99,
+   "target": 822.26,
+   "qty": 0.074429,
+   "lev": 12,
+   "margin": 5,
+   "forecast": 50,
+   "strategy": "(د) مع الاتجاه بسعر السوق",
+   "strategy_en": "(D) With the trend, at market",
+   "grade": "تدريب",
+   "at": "2026-12-27T14:18:00Z",
+   "enteredAt": "2026-12-27T14:18:00Z",
+   "plan": "دخلنا بسعر السوق 806.14. الستوب 2.5% من الدخول. لو كسبنا 2% نحفظ 1.5%، ولو 3% نحفظ 2.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. الحجم نص العادي لأن الطريقة تحت التجربة",
+   "plan_en": "Entered at market, 806.14. Stop 2.5% from entry. At 2% profit we keep 1.5%, at 3% we keep 2.5%, and so on. Closed after 24 hours at most. Half the usual size, because this method is on trial",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "منطقة 793.00 لـ 798.00 رفعت السعر 4 مرات على فريم الساعة",
+    "طالعة 19% في شهر، وسعرها فوق متوسط 20 و50 على 4 ساعات"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "The 793.00 to 798.00 zone lifted price 4 times on the 1h chart",
+    "Up 19% in a month, and price is above its 20 and 50 averages on the 4h"
+   ],
+   "wrong": "لو نزلت 2.5% تحت سعر الدخول، يعني تحت المنطقة دي",
+   "wrong_en": "A 2.5% drop below the entry, which is under this zone",
+   "weak": "أعلى من سعرها من 20 يوم بـ 3% بس، والساعة ماشية عرضي",
+   "weak_en": "Only 3% above its price 20 days ago, and the 1h is moving sideways",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 798.0,
+     "lo": 793.0
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T21:00:00Z",
+     "p": 797.56,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-26T22:00:00Z",
+     "p": 793.07,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T02:00:00Z",
+     "p": 797.52,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T13:00:00Z",
+     "p": 793.19,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "market",
+    "stopPct": 0.025,
+    "from": "2026-12-27T14:18:00Z",
+    "until": "2026-12-27T14:18:00Z",
+    "notional": 60,
+    "hours": 24,
+    "trail": {
+     "from": 0.02,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T14:18:00Z"
+   }
   }
  ],
  "lessons": [
@@ -4067,7 +4225,7 @@
    "at": "2026-12-24T18:00:00Z"
   }
  ],
- "dailyTarget": "Infinity",
+ "dailyTarget": "∞",
  "mistakes": [
   {
    "what": "دخول عكس حركة سريعة من غير شمعة رفض",
