@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T20:29:04Z",
+ "updatedAt": "2026-12-28T22:24:38Z",
  "balance": 467.73,
  "marks": {
   "1000PEPEUSDT": [
@@ -7294,7 +7294,12 @@
      ]
     },
     "trailFrom": "2026-12-28T20:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T22:24:38Z",
+   "result": "عدت المستوى 0.003353 بقفلة 11 بالليل وبيتكوين ما سمحش، فالمستوى بقى قديم. اتبدل بصفقة 102 فوق 0.003553",
+   "result_en": "It closed above 0.003353 at 11 PM while Bitcoin did not agree, so the level went stale. Replaced by trade 102 above 0.003553"
   },
   {
    "n": 99,
@@ -7368,6 +7373,213 @@
     },
     "trailFrom": "2026-12-28T20:29:00Z"
    }
+  },
+  {
+   "n": 100,
+   "sym": "JTOUSDT",
+   "coin": "جيتو",
+   "side": "long",
+   "entry": 0.1669,
+   "approx": true,
+   "stop": 0.1662,
+   "target": 0.1702,
+   "qty": 4493.708808,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-28T22:24:00Z",
+   "plan": "نشتري لو شمعة ساعة قفلت فوق 0.1669، وبيتكوين معانا: خطه مش نازل، وسعره فوق متوسطاته على الساعة. لحد 29 ديسمبر 10 بالليل. الستوب 0.4%. لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل",
+   "plan_en": "Buy if a 1h candle closes above 0.1669 and Bitcoin agrees: its line is not down, and its price is above its 1h averages. Until 29 December 10 PM. Stop 0.4%. At 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on",
+   "why": [
+    "الاتجاه: خط بيتكوين: الساعة كسرت لفوق، و4 ساعات محصور. ناقص إن بيتكوين يعدي متوسطاته على الساعة (حوالي 48,900)",
+    "طالعة على 4 ساعات، وأعلى بـ 7% من سعرها من 20 يوم، وحركتها 1.5% في الساعة",
+    "أعلى سعر في 20 ساعة 0.1669، واتلمس مرتين. السعر دلوقتي 0.1643، تحته بـ 1.6%"
+   ],
+   "why_en": [
+    "Trend: Bitcoin line: the 1h broke upward and the 4h is between its lines. Bitcoin still has to clear its 1h averages (about 48,900)",
+    "Up on the 4h, 7% above its price 20 days ago, and it moves 1.5% an hour",
+    "The 20-hour high is 0.1669, touched 2 times. Price is 0.1643, 1.6% below it"
+   ],
+   "wrong": "لو نزلت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "العملة أقل بـ 32% من سعرها من شهر، يعني الطلوع لسه جديد",
+   "weak_en": "The coin is 32% below its price a month ago, so the rise is still young",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.1669,
+     "lo": 0.1664
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T15:00:00Z",
+     "p": 0.1664,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T21:00:00Z",
+     "p": 0.1668,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.1669,
+    "btc": "up",
+    "stopPct": 0.004,
+    "from": "2026-12-28T22:24:00Z",
+    "until": "2026-12-29T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02,
+     "pre": [
+      0.005,
+      0.0025
+     ]
+    },
+    "trailFrom": "2026-12-28T22:24:00Z"
+   }
+  },
+  {
+   "n": 101,
+   "sym": "FARTCOINUSDT",
+   "coin": "فارت كوين",
+   "side": "long",
+   "entry": 0.06746,
+   "approx": true,
+   "stop": 0.06719,
+   "target": 0.06881,
+   "qty": 11117.699377,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "تدريب",
+   "at": "2026-12-28T22:24:00Z",
+   "plan": "نشتري لو شمعة ساعة قفلت فوق 0.06746، وبيتكوين معانا: خطه مش نازل، وسعره فوق متوسطاته على الساعة. لحد 29 ديسمبر 10 بالليل. الستوب 0.4%. لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل",
+   "plan_en": "Buy if a 1h candle closes above 0.06746 and Bitcoin agrees: its line is not down, and its price is above its 1h averages. Until 29 December 10 PM. Stop 0.4%. At 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on",
+   "why": [
+    "الاتجاه: خط بيتكوين: الساعة كسرت لفوق، و4 ساعات محصور. ناقص إن بيتكوين يعدي متوسطاته على الساعة (حوالي 48,900)",
+    "طالعة على 4 ساعات، وأعلى بـ 15% من سعرها من 20 يوم، وحركتها 1.5% في الساعة",
+    "أعلى سعر في 20 ساعة 0.06746، واتلمس مرة واحدة. السعر دلوقتي 0.06649، تحته بـ 1.5%"
+   ],
+   "why_en": [
+    "Trend: Bitcoin line: the 1h broke upward and the 4h is between its lines. Bitcoin still has to clear its 1h averages (about 48,900)",
+    "Up on the 4h, 15% above its price 20 days ago, and it moves 1.5% an hour",
+    "The 20-hour high is 0.06746, touched 1 time. Price is 0.06649, 1.5% below it"
+   ],
+   "wrong": "لو نزلت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "عملة ميم، والقمة اتلمست مرة واحدة، ومتوسطات 4 ساعات قريبة من بعض",
+   "weak_en": "A meme coin, the high was touched once, and its 4h averages are close together",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.06746,
+     "lo": 0.06736
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T21:00:00Z",
+     "p": 0.06746,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.06746,
+    "btc": "up",
+    "stopPct": 0.004,
+    "from": "2026-12-28T22:24:00Z",
+    "until": "2026-12-29T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02,
+     "pre": [
+      0.005,
+      0.0025
+     ]
+    },
+    "trailFrom": "2026-12-28T22:24:00Z"
+   }
+  },
+  {
+   "n": 102,
+   "sym": "PUMPUSDT",
+   "coin": "بامب",
+   "side": "long",
+   "entry": 0.003553,
+   "approx": true,
+   "stop": 0.003539,
+   "target": 0.003624,
+   "qty": 211089.220377,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "تدريب",
+   "at": "2026-12-28T22:24:00Z",
+   "plan": "نشتري لو شمعة ساعة قفلت فوق 0.003553، وبيتكوين معانا: خطه مش نازل، وسعره فوق متوسطاته على الساعة. لحد 29 ديسمبر 10 بالليل. الستوب 0.4%. لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل",
+   "plan_en": "Buy if a 1h candle closes above 0.003553 and Bitcoin agrees: its line is not down, and its price is above its 1h averages. Until 29 December 10 PM. Stop 0.4%. At 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on",
+   "why": [
+    "الاتجاه: خط بيتكوين: الساعة كسرت لفوق، و4 ساعات محصور. ناقص إن بيتكوين يعدي متوسطاته على الساعة (حوالي 48,900)",
+    "طالعة على 4 ساعات، وأعلى بـ 36% من سعرها من 20 يوم، وحركتها 2.3% في الساعة",
+    "أعلى سعر في 20 ساعة 0.003553، واتلمس مرة واحدة. السعر دلوقتي 0.003394، تحته بـ 4.7%"
+   ],
+   "why_en": [
+    "Trend: Bitcoin line: the 1h broke upward and the 4h is between its lines. Bitcoin still has to clear its 1h averages (about 48,900)",
+    "Up on the 4h, 36% above its price 20 days ago, and it moves 2.3% an hour",
+    "The 20-hour high is 0.003553, touched 1 time. Price is 0.003394, 4.7% below it"
+   ],
+   "wrong": "لو نزلت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "طلعت 10% في ساعتين ورجعت، والقمة اتلمست مرة واحدة",
+   "weak_en": "It rose 10% in two hours and pulled back, and the high was touched once",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.003553,
+     "lo": 0.003545
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T21:00:00Z",
+     "p": 0.003553,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.003553,
+    "btc": "up",
+    "stopPct": 0.004,
+    "from": "2026-12-28T22:24:00Z",
+    "until": "2026-12-29T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02,
+     "pre": [
+      0.005,
+      0.0025
+     ]
+    },
+    "trailFrom": "2026-12-28T22:24:00Z"
+   }
   }
  ],
  "lessons": [
@@ -7380,10 +7592,10 @@
   },
   {
    "idea": "نحفظ مكسب من بدري: 0.5% نحفظ منه 0.25%",
-   "what": "على آخر 21 صفقة، 7 خسائر كانت هتبقى مكسب صغير، و4 مكاسب كانت هتصغر، والصافي أحسن بحوالي 11$. في اختبار سنتين النتيجة اتحسنت حوالي 0.2$ في الصفقة، بس لسه المتوسط خسارة. وقف الستوب عند سعر الدخول بالظبط ما فرقش",
+   "what": "اتحسبت على كل صفقات 75x، من 14 لـ 81 (38 صفقة): الحقيقي خسارة 18.31$، وبالقاعدة دي مكسب 11.07$، يعني فرق 29.38$. 11 خسارة كانت هتبقى مكسب صغير، و6 مكاسب كانت هتصغر. في اختبار سنتين النتيجة اتحسنت حوالي 0.2$ في الصفقة، بس لسه المتوسط خسارة",
    "idea_en": "Keep some profit early: at 0.5% keep 0.25%",
-   "what_en": "Over the last 21 trades, 7 losses would have been small wins and 4 wins would have shrunk, about 11$ better in total. In a two-year test the result improved by about 0.2$ a trade, but the average is still a loss. A stop exactly at the entry price made no difference",
-   "at": "2026-12-28T20:21:49Z"
+   "what_en": "Worked out on every 75x trade, 14 to 81 (38 trades): the real result was a loss of 18.31$, and with this rule a win of 11.07$, a 29.38$ difference. 11 losses would have been small wins, and 6 wins would have shrunk. In a two-year test the result improved by about 0.2$ a trade, but the average is still a loss",
+   "at": "2026-12-28T22:24:38Z"
   },
   {
    "idea": "الخط النازل بيترسم من فوق على القمم",
@@ -7588,8 +7800,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. من صفقة 86: لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. From trade 86: at 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين على الساعة كسر الخط النازل لفوق، بس لسه تحت متوسط 50 (48,908). الناحيتين جاهزين: 4 أوامر شراء لو عدى متوسطاته، و10 أوامر بيع لو رجع ينزل. ولا واحد هيدخل قبل ما بيتكوين يأكد.",
- "note_en": "Bitcoin broke its falling 1h line upward, but is still below its 50 average (48,908). Both sides are ready: 4 buy orders if it clears its averages, and 10 short orders if it turns down again. None enters before Bitcoin confirms.",
+ "note": "بيتكوين على الساعة كسر الخط النازل لفوق، ووصل 48,900 عند متوسط 50 واتردّ منه. الناحيتين جاهزين: 6 أوامر شراء لو عدى متوسطاته، و10 أوامر بيع لو رجع ينزل. ولا واحد هيدخل قبل ما بيتكوين يأكد.",
+ "note_en": "Bitcoin broke its falling 1h line upward, reached 48,900 at its 50 average and was pushed back. Both sides are ready: 6 buy orders if it clears its averages, and 10 short orders if it turns down again. None enters before Bitcoin confirms.",
  "noteUntil": "2026-12-29T20:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 0.5% ورجعنا، نحفظ حوالي 1.1$، ولو 1% حوالي 3$، ولو 2% حوالي 10.5$. فلازم كام صفقة تمشي بعيد عشان تغطي الخسائر.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 0.5% and price comes back, we keep about 1.1$, at 1% about 3$, and at 2% about 10.5$. So a few trades have to run far to cover the losses.",
