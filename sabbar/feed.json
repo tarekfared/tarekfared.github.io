@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T17:31:31Z",
- "balance": 461.08,
+ "updatedAt": "2026-12-28T03:31:28Z",
+ "balance": 445.37,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -490,7 +490,12 @@
      "hi": 42.55,
      "lo": 42.4
     }
-   ]
+   ],
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-27T20:17:00Z",
+   "result": "اتلغت: السعر لمس 43.12، فوق 43.05، قبل ما ينزل لـ 42.55",
+   "result_en": "Cancelled: price touched 43.12, above 43.05, before it fell to 42.55"
   },
   {
    "n": 14,
@@ -3274,18 +3279,22 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T08:10:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-27T20:00:00Z",
+   "result": "اتلغت 10 بالليل: مفيش شمعة ساعة قفلت فوق المستوى",
+   "result_en": "Cancelled at 10 PM: no 1h candle closed above the level"
   },
   {
    "n": 49,
    "sym": "ENAUSDT",
    "coin": "إيثينا",
    "side": "long",
-   "entry": 0.1311,
-   "approx": true,
-   "stop": 0.13058,
-   "target": 0.1337,
-   "qty": 5720.823799,
+   "entry": 0.1323,
+   "stop": 0.13177,
+   "target": 0.1349,
+   "qty": 5668.93424,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -3329,7 +3338,16 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T08:10:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T18:00:00Z",
+   "final": "loss",
+   "net": -3.75,
+   "exit": 0.13177,
+   "closedAt": "2026-12-27T18:25:00Z",
+   "result": "طلعت لـ 0.13346 (0.88%) وما وصلتش 1%، والكسر ما كملش",
+   "result_en": "It rose to 0.13346 (0.88%), short of 1%, and the break did not hold",
+   "learned": "خسارة عادية، والقواعد اتنفذت",
+   "learned_en": "A normal loss, and the rules were followed"
   },
   {
    "n": 50,
@@ -3448,18 +3466,22 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T08:10:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-27T20:00:00Z",
+   "result": "اتلغت 10 بالليل: مفيش شمعة ساعة قفلت فوق المستوى",
+   "result_en": "Cancelled at 10 PM: no 1h candle closed above the level"
   },
   {
    "n": 52,
    "sym": "LITUSDT",
    "coin": "لايتر",
    "side": "long",
-   "entry": 2.6832,
-   "approx": true,
-   "stop": 2.6725,
-   "target": 2.7369,
-   "qty": 279.516995,
+   "entry": 2.7156,
+   "stop": 2.7047,
+   "target": 2.77,
+   "qty": 276.182059,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -3516,7 +3538,16 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T08:10:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T19:00:00Z",
+   "final": "loss",
+   "net": -3.76,
+   "exit": 2.7047,
+   "closedAt": "2026-12-27T19:40:00Z",
+   "result": "طلعت لـ 2.7336 (0.66%) وما وصلتش 1%، ورجعت مع باقي العملات",
+   "result_en": "It rose to 2.7336 (0.66%), short of 1%, and fell back with the other coins",
+   "learned": "خسارة عادية، والقواعد اتنفذت",
+   "learned_en": "A normal loss, and the rules were followed"
   },
   {
    "n": 53,
@@ -3683,11 +3714,10 @@
    "sym": "MONUSDT",
    "coin": "موناد",
    "side": "long",
-   "entry": 0.00922,
-   "approx": true,
-   "stop": 0.009183,
-   "target": 0.009404,
-   "qty": 81344.902386,
+   "entry": 0.009354,
+   "stop": 0.009317,
+   "target": 0.009541,
+   "qty": 80179.602309,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -3744,7 +3774,16 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T14:16:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T19:00:00Z",
+   "final": "loss",
+   "net": -3.72,
+   "exit": 0.009317,
+   "closedAt": "2026-12-27T19:05:00Z",
+   "result": "نزلت على طول بعد الدخول. كانت وصلت 0.009498 قبل القفلة ورجعت منها",
+   "result_en": "It fell right after the entry. It had reached 0.009498 before the close and pulled back",
+   "learned": "فكرة للاختبار: قفلة بعيدة عن قمة شمعتها إشارة أضعف",
+   "learned_en": "An idea to test: a close far below its candle high is a weaker signal"
   },
   {
    "n": 56,
@@ -3818,7 +3857,12 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T14:16:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-27T20:00:00Z",
+   "result": "اتلغت 10 بالليل: مفيش شمعة ساعة قفلت فوق المستوى",
+   "result_en": "Cancelled at 10 PM: no 1h candle closed above the level"
   },
   {
    "n": 57,
@@ -3892,18 +3936,22 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T14:16:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-27T20:00:00Z",
+   "result": "اتلغت 10 بالليل: مفيش شمعة ساعة قفلت فوق المستوى",
+   "result_en": "Cancelled at 10 PM: no 1h candle closed above the level"
   },
   {
    "n": 58,
    "sym": "PENDLEUSDT",
    "coin": "بندل",
    "side": "long",
-   "entry": 0.9831,
-   "approx": true,
-   "stop": 0.9792,
-   "target": 1.0028,
-   "qty": 762.89289,
+   "entry": 0.9868,
+   "stop": 0.9829,
+   "target": 1.007,
+   "qty": 760.032428,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -3966,7 +4014,16 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T14:16:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T18:00:00Z",
+   "final": "loss",
+   "net": -3.71,
+   "exit": 0.9829,
+   "closedAt": "2026-12-27T18:30:00Z",
+   "result": "طلعت لـ 0.9900 (0.32%) بس، ورجعت تحت المستوى",
+   "result_en": "It rose only to 0.9900 (0.32%) and fell back below the level",
+   "learned": "نقطة الضعف كانت مكتوبة من الأول: الاتجاه الكبير ضعيف",
+   "learned_en": "The weak point was written at the start: the bigger trend was weak"
   },
   {
    "n": 59,
@@ -4147,11 +4204,10 @@
    "sym": "PUMPUSDT",
    "coin": "بمب",
    "side": "long",
-   "entry": 0.003362,
-   "approx": true,
-   "stop": 0.003349,
-   "target": 0.003429,
-   "qty": 223081.499108,
+   "entry": 0.003474,
+   "stop": 0.00346,
+   "target": 0.003543,
+   "qty": 215889.464594,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -4208,18 +4264,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T17:31:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T18:00:00Z",
+   "final": "loss",
+   "net": -3.77,
+   "exit": 0.00346,
+   "closedAt": "2026-12-27T18:05:00Z",
+   "result": "طلعت لـ 0.003503 (0.83%) وما وصلتش 1%، ونزلت للستوب في أول 5 دقايق",
+   "result_en": "It rose to 0.003503 (0.83%), short of 1%, and hit the stop within 5 minutes",
+   "learned": "دخلنا متأخر: الشمعة قفلت 3.3% فوق المستوى، والستوب 0.4% قريب جدًا من عملة بتتحرك 1.9% في الساعة",
+   "learned_en": "A late entry: the candle closed 3.3% above the level, and a 0.4% stop is very close for a coin that moves 1.9% an hour"
   },
   {
    "n": 62,
    "sym": "ZECUSDT",
    "coin": "زي كاش",
    "side": "long",
-   "entry": 819.77,
-   "approx": true,
-   "stop": 816.49,
-   "target": 836.17,
-   "qty": 0.914891,
+   "entry": 824.65,
+   "stop": 828.77,
+   "target": 841.1,
+   "qty": 0.909477,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -4282,7 +4346,16 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T17:31:00Z"
-   }
+   },
+   "enteredAt": "2026-12-27T18:00:00Z",
+   "final": "win",
+   "net": 3,
+   "exit": 828.77,
+   "closedAt": "2026-12-27T18:15:00Z",
+   "result": "طلعت لـ 836.54 (1.44%)، فالستوب اتنقل لمكسب 0.5%، ورجعت لمسته",
+   "result_en": "It rose to 836.54 (1.44%), so the stop moved to 0.5% profit, and price came back to it",
+   "learned": "فيها حظ: قربت 1.9$ من الستوب الأصلي قبل ما تطلع",
+   "learned_en": "Some luck: price came within 1.9$ of the first stop before it rose"
   },
   {
    "n": 63,
@@ -4350,7 +4423,614 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-27T17:31:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-27T20:00:00Z",
+   "result": "اتلغت 10 بالليل: مفيش شمعة ساعة قفلت فوق المستوى",
+   "result_en": "Cancelled at 10 PM: no 1h candle closed above the level"
+  },
+  {
+   "n": 64,
+   "sym": "LITUSDT",
+   "coin": "لايتر",
+   "side": "long",
+   "entry": 2.7346,
+   "approx": true,
+   "stop": 2.7237,
+   "target": 2.7893,
+   "qty": 274.263146,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 2.7346، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 2.7346, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "لمستين الليلة: 2.7305 و2.7346",
+    "أعلى بحوالي 29% من سعرها من 20 يوم، وحركتها 1.4% في الساعة"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "Two touches tonight: 2.7305 and 2.7346",
+    "About 29% above its price 20 days ago, and it moves 1.4% an hour"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "خسرنا عليها في صفقة 52 الليلة، واللمستين ورا بعض، ولازم تطلع 2.2% الأول",
+   "weak_en": "We lost on it in trade 52 tonight, and it must rise 2.2% first",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 2.7346,
+     "lo": 2.7305
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T18:00:00Z",
+     "p": 2.7305,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T19:00:00Z",
+     "p": 2.7346,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 2.7346,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 65,
+   "sym": "ARUSDT",
+   "coin": "أرويف",
+   "side": "long",
+   "entry": 2.124,
+   "approx": true,
+   "stop": 2.116,
+   "target": 2.166,
+   "qty": 353.107345,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 2.124، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 2.124, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "منطقة 2.118 لـ 2.124 وقفت السعر 3 مرات النهارده",
+    "أعلى بحوالي 11% من سعرها من 20 يوم، وحركتها 1.2% في الساعة"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "The 2.118 to 2.124 zone stopped price 3 times today",
+    "About 11% above its price 20 days ago, and it moves 1.2% an hour"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "لازم تطلع 2% الأول، والقمم الأخيرة بتنزل",
+   "weak_en": "It must rise 2% first, and its recent highs are falling",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 2.124,
+     "lo": 2.118
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T09:00:00Z",
+     "p": 2.118,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T14:00:00Z",
+     "p": 2.124,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T16:00:00Z",
+     "p": 2.119,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 2.124,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 66,
+   "sym": "LDOUSDT",
+   "coin": "ليدو",
+   "side": "long",
+   "entry": 0.2225,
+   "approx": true,
+   "stop": 0.2216,
+   "target": 0.227,
+   "qty": 3370.786517,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 0.2225، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 0.2225, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "منطقة 0.2217 لـ 0.2225 وقفت السعر 5 مرات",
+    "أعلى بحوالي 11% من سعرها من 20 يوم"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "The 0.2217 to 0.2225 zone stopped price 5 times",
+    "About 11% above its price 20 days ago"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "حركتها 0.90% في الساعة، على حد الشرط بالظبط",
+   "weak_en": "It moves 0.90% an hour, right at the limit",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.2225,
+     "lo": 0.2217
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T13:00:00Z",
+     "p": 0.2223,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T17:00:00Z",
+     "p": 0.2221,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T18:00:00Z",
+     "p": 0.2225,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.2225,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 67,
+   "sym": "PENDLEUSDT",
+   "coin": "بندل",
+   "side": "long",
+   "entry": 0.9903,
+   "approx": true,
+   "stop": 0.9863,
+   "target": 1.0101,
+   "qty": 757.346259,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 0.9903، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 0.9903, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "لمستين الليلة: 0.9875 و0.9903، وقمة 25 ديسمبر عند نفس السعر تقريبًا",
+    "القيعان بتعلى، وحركتها 1.1% في الساعة"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "Two touches tonight: 0.9875 and 0.9903, near the 25 December high",
+    "The lows are rising, and it moves 1.1% an hour"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "خسرنا عليها في صفقة 58 الليلة، وأعلى بحوالي 4% بس من سعرها من 20 يوم",
+   "weak_en": "We lost on it in trade 58 tonight, and it is only 4% above its price 20 days ago",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.9903,
+     "lo": 0.9875
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T17:00:00Z",
+     "p": 0.9875,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T18:00:00Z",
+     "p": 0.9903,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.9903,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 68,
+   "sym": "ZECUSDT",
+   "coin": "زي كاش",
+   "side": "long",
+   "entry": 836.77,
+   "approx": true,
+   "stop": 833.42,
+   "target": 853.51,
+   "qty": 0.896304,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 836.77، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 836.77, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "لمستين الليلة: 833 و836.77، وقمة 26 ديسمبر عند نفس السعر تقريبًا",
+    "أعلى بحوالي 13% من سعرها من 20 يوم، وحركتها 1.2% في الساعة"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "Two touches tonight: 833 and 836.77, near the 26 December high",
+    "About 13% above its price 20 days ago, and it moves 1.2% an hour"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "قمة 845 يوم 23 ديسمبر قريبة فوق الدخول، ولازم تطلع 2.3% الأول",
+   "weak_en": "The 845 high of 23 December is close above, and it must rise 2.3% first",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 836.77,
+     "lo": 833
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T17:00:00Z",
+     "p": 833,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T18:00:00Z",
+     "p": 836.77,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 836.77,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 69,
+   "sym": "UNIUSDT",
+   "coin": "يوني سواب",
+   "side": "long",
+   "entry": 4.736,
+   "approx": true,
+   "stop": 4.717,
+   "target": 4.831,
+   "qty": 158.361486,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 4.736، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 4.736, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "لمستين الصبح: 4.723 و4.736",
+    "أعلى بحوالي 18% من سعرها من 20 يوم، وحركتها 1.2% في الساعة"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "Two touches this morning: 4.723 and 4.736",
+    "About 18% above its price 20 days ago, and it moves 1.2% an hour"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "خسرنا عليها في صفقتين 32 و50، ولازم تطلع 2.1% الأول",
+   "weak_en": "We lost on it in trades 32 and 50, and it must rise 2.1% first",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 4.736,
+     "lo": 4.723
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T08:00:00Z",
+     "p": 4.723,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T09:00:00Z",
+     "p": 4.736,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 4.736,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 70,
+   "sym": "AEROUSDT",
+   "coin": "إيرودروم",
+   "side": "long",
+   "entry": 0.423,
+   "approx": true,
+   "stop": 0.4213,
+   "target": 0.4315,
+   "qty": 1773.049645,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 0.4230، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 0.4230, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "منطقة 0.4222 لـ 0.4230 وقفت السعر 3 مرات الليلة",
+    "أعلى بحوالي 24% من سعرها من 20 يوم، وحركتها 1.2% في الساعة"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "The 0.4222 to 0.4230 zone stopped price 3 times tonight",
+    "About 24% above its price 20 days ago, and it moves 1.2% an hour"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "قمة 0.4247 يوم 26 ديسمبر قريبة فوق الدخول، وحجم تداولها قليل",
+   "weak_en": "The 0.4247 high of 26 December is close above, and volume is low",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.423,
+     "lo": 0.4222
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T16:00:00Z",
+     "p": 0.4222,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T17:00:00Z",
+     "p": 0.4228,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T18:00:00Z",
+     "p": 0.423,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.423,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
+  },
+  {
+   "n": 71,
+   "sym": "SPXUSDT",
+   "coin": "SPX6900",
+   "side": "long",
+   "entry": 0.2815,
+   "approx": true,
+   "stop": 0.2804,
+   "target": 0.2871,
+   "qty": 2664.298401,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 30,
+   "strategy": "(ج) كسر 20 ساعة",
+   "strategy_en": "(C) 20-hour break",
+   "grade": "مطابقة",
+   "at": "2026-12-27T20:17:00Z",
+   "plan": "ندخل لو شمعة ساعة قفلت فوق 0.2815، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% من الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتقفل بعد 24 ساعة بالكتير. تتلغي لو بيتكوين قفل تحت خطه الصاعد",
+   "plan_en": "Enter if a 1h candle closes above 0.2815, until 28 December 10 PM. Stop 0.4% from entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Closed after 24 hours at most. Cancelled if Bitcoin closes below its rising line",
+   "why": [
+    "الاتجاه: خط بيتكوين طالع على الساعة و4 ساعات، والعملة طالعة على 4 ساعات",
+    "لمستين الليلة: 0.2805 و0.2815",
+    "أعلى بحوالي 8% من سعرها من 20 يوم، والقيعان بتعلى من 0.2590"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is up on the 1h and 4h, and the coin is up on the 4h",
+    "Two touches tonight: 0.2805 and 0.2815",
+    "About 8% above its price 20 days ago, and the lows are rising from 0.2590"
+   ],
+   "wrong": "لو رجعت تحت سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% below the entry",
+   "weak": "حجم تداولها ضعيف، وطلعت 7% من الصبح، فالدخول متأخر",
+   "weak_en": "Volume is low, and it is up 7% since the morning, so this is a late entry",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.2815,
+     "lo": 0.2805
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T18:00:00Z",
+     "p": 0.2815,
+     "s": "h"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T19:00:00Z",
+     "p": 0.2805,
+     "s": "h"
+    }
+   ],
+   "rule": {
+    "kind": "break",
+    "level": 0.2815,
+    "stopPct": 0.004,
+    "from": "2026-12-27T20:17:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-27T20:17:00Z"
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-28T00:00:00Z",
+   "result": "اتلغت قبل الدخول: بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256)",
+   "result_en": "Cancelled before entry: Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256)"
   }
  ],
  "lessons": [
@@ -4543,9 +5223,9 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين قفل 6 بالليل على 49,918، فوق خط الـ 4 ساعات (49,685). فأوامر الشراء لسه شغالة لحد 10 بالليل.",
- "note_en": "Bitcoin closed at 49,918 at 6 PM, above the 4h line (49,685). So the buy orders stay on until 10 PM.",
- "noteUntil": "2026-12-27T20:00:00Z",
+ "note": "بيتكوين كسر خطه الصاعد على الساعة و4 ساعات في قفلة 2 بالليل (49,256). أوامر الشراء كلها اتلغت، ودلوقتي بندوّر على بيع بس.",
+ "note_en": "Bitcoin broke its rising line on the 1h and the 4h at the 2 AM close (49,256). All buy orders are cancelled, and now we look for shorts only.",
+ "noteUntil": "2026-12-28T20:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 1% ورجعنا، نحفظ حوالي 3$، ولو 2% نحفظ حوالي 10.5$. فلازم نكسب أكتر من نص الصفقات، أو كام صفقة تمشي بعيد.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 1% and price comes back, we keep about 3$, and at 2% about 10.5$. So we need to win more than half, or have a few trades that run far.",
  "rules": [
