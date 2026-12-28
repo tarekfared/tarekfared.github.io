@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T12:52:19Z",
- "balance": 472.38,
+ "updatedAt": "2026-12-28T18:07:16Z",
+ "balance": 464.88,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -5553,11 +5553,10 @@
    "sym": "NEARUSDT",
    "coin": "نير",
    "side": "short",
-   "entry": 2.157,
-   "approx": true,
-   "stop": 2.166,
-   "target": 2.114,
-   "qty": 347.705146,
+   "entry": 2.125,
+   "stop": 2.1335,
+   "target": 2.0825,
+   "qty": 352.941176,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5623,18 +5622,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T12:44:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T16:00:00Z",
+   "final": "loss",
+   "net": -3.75,
+   "exit": 2.1335,
+   "closedAt": "2026-12-28T16:47:00Z",
+   "result": "رجعت لـ 2.158 ولمست المستوى، والساعة قفلت 2.125 ودخلنا. نزلت 0.3% بس، ورجعت للستوب 2.1335",
+   "result_en": "It came back to 2.158 and touched the level, the hour closed at 2.125 and we entered. It fell only 0.3% and came back to the stop at 2.1335",
+   "learned": "المستوى مسك صح، بس دخولنا بعد قفلة الساعة جه متأخر، تحت المستوى بـ 1.5%. من الأوامر الجاية التأكيد بقفلة 15 دقيقة",
+   "learned_en": "The level held, but entering after the 1h close came late, 1.5% below the level. New orders confirm on a 15-minute close"
   },
   {
    "n": 79,
    "sym": "ICPUSDT",
    "coin": "إنترنت كمبيوتر",
    "side": "short",
-   "entry": 1.385,
-   "approx": true,
-   "stop": 1.391,
-   "target": 1.357,
-   "qty": 541.516245,
+   "entry": 1.375,
+   "stop": 1.3805,
+   "target": 1.3475,
+   "qty": 545.454545,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5706,7 +5713,16 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T12:44:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T14:00:00Z",
+   "final": "loss",
+   "net": -3.75,
+   "exit": 1.3805,
+   "closedAt": "2026-12-28T14:43:00Z",
+   "result": "رجعت لـ 1.386 ولمست المستوى، والساعة قفلت 1.375 ودخلنا. نزلت 0.5% بس، ورجعت للستوب 1.3805",
+   "result_en": "It came back to 1.386 and touched the level, the hour closed at 1.375 and we entered. It fell only 0.5% and came back to the stop at 1.3805",
+   "learned": "تاني خسارة على نفس العملة في نفس اليوم. الستوب 0.4% ضيق على عملة بتتحرك 1.2% في الساعة",
+   "learned_en": "The second loss on this coin today. A 0.4% stop is tight for a coin that moves 1.2% an hour"
   },
   {
    "n": 80,
@@ -6197,6 +6213,13 @@
  ],
  "lessons": [
   {
+   "idea": "الخط النازل بيترسم من فوق على القمم",
+   "what": "كان الرسم بيوصل القيعان النازلة بخط، وده غلط واتصلح. الخط بيقول الاتجاه بس: في اختبار سنتين، البيع من لمسة الخط نفسه بستوب 0.4% خسر حوالي 0.5$ في الصفقة في المتوسط",
+   "idea_en": "A falling line is drawn from above, on the tops",
+   "what_en": "The chart was joining the falling lows with a line, which was wrong and is now fixed. The line only tells the direction: in a two-year test, selling at a touch of the line itself with a 0.4% stop lost about 0.5$ a trade on average",
+   "at": "2026-12-28T18:07:16Z"
+  },
+  {
    "idea": "الاتجاه الأول، وبعدين نقطة الريتيست، وبعدين ندخل",
    "what": "لما بيتكوين كسر خطه وقلبنا بيع، 4 من 6 كسبوا. الريتيست دخوله أحسن شوية في اختبار سنتين، بس بيفوّت النزلات السريعة",
    "idea_en": "Direction first, then the retest point, then the entry",
@@ -6392,13 +6415,13 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين نازل على الساعة و4 ساعات (قفل 2 الظهر 48,127). بنستنى السعر يرجع للقاع المكسور، ونبيع لو اترفض من عنده.",
- "note_en": "Bitcoin is down on the 1h and the 4h (it closed at 48,127 at 2 PM). We wait for price to come back to the broken low, and sell if it is rejected there.",
+ "note": "بيتكوين نازل على الساعة و4 ساعات (قفل 8 بالليل 48,588، تحت الخط النازل 48,652). سيليستيا دخلت بيع، و5 أوامر لسه مستنيين لحد 10 بالليل.",
+ "note_en": "Bitcoin is down on the 1h and the 4h (it closed at 48,588 at 8 PM, below the falling line at 48,652). TIA is open as a short, and 5 orders are still waiting until 10 PM.",
  "noteUntil": "2026-12-28T20:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 1% ورجعنا، نحفظ حوالي 3$، ولو 2% نحفظ حوالي 10.5$. فلازم نكسب أكتر من نص الصفقات، أو كام صفقة تمشي بعيد.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 1% and price comes back, we keep about 3$, and at 2% about 10.5$. So we need to win more than half, or have a few trades that run far.",
  "rules": [
-  "أول حاجة خط بيتكوين (آخر قاعين أو قمتين) على الساعة و4 ساعات. لو واحد منهم عكس الصفقة، ما ندخلش",
+  "أول حاجة خط بيتكوين على الساعة و4 ساعات: النازل بيترسم من فوق على القمم، والصاعد من تحت على القيعان. لو واحد منهم عكس الصفقة، ما ندخلش",
   "اتجاه العملة نفسها واحد على 4 ساعات و20 يوم، وبيتكوين على الساعة ماشي معاه، وفي الدخول بسعر السوق خط العملة نفسها كمان مش عكسنا",
   "حركة العملة 0.9% أو أكتر في الساعة، عشان الهدف 2% يبقى ممكن",
   "شراء: كسر أعلى سعر في 20 ساعة بقفلة ساعة. بيع: كسر أقل سعر، أو رجوع للمستوى بعد كسره",
@@ -6408,7 +6431,7 @@
   "العدد مفتوح، بس لو كله خسر الرصيد يفضل فوق 400$"
  ],
  "rules_en": [
-  "First, the Bitcoin trendline (last two lows or highs) on the 1h and 4h. If either is against the trade, no entry",
+  "First, the Bitcoin trendline on the 1h and 4h: a falling line runs along the tops, a rising line along the lows. If either is against the trade, no entry",
   "The coin's own 4-hour and 20-day trends agree, and Bitcoin on the 1h goes the same way. For market entries, the coin's own line is not against us either",
   "The coin moves 0.9% or more an hour, so a 2% goal is possible",
   "Long: a 1h close above the 20-hour high. Short: a break of the 20-hour low, or a retest after it",
