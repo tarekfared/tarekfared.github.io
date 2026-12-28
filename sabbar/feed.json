@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T04:35:05Z",
- "balance": 445.37,
+ "updatedAt": "2026-12-28T12:44:32Z",
+ "balance": 472.38,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -5037,11 +5037,10 @@
    "sym": "ONDOUSDT",
    "coin": "أوندو",
    "side": "short",
-   "entry": 0.1492,
-   "approx": true,
-   "stop": 0.1498,
-   "target": 0.1462,
-   "qty": 5026.809651,
+   "entry": 0.1474,
+   "stop": 0.14519,
+   "target": 0.14445,
+   "qty": 5088.195387,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5110,18 +5109,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T04:35:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T07:00:00Z",
+   "final": "win",
+   "net": 10.5,
+   "exit": 0.14519,
+   "closedAt": "2026-12-28T07:12:00Z",
+   "result": "نزلت لـ 0.1442 (2.2%)، فالستوب اتنقل لمكسب 1.5%، ورجعت لمسته",
+   "result_en": "It fell to 0.1442 (2.2%), so the stop moved to 1.5% profit, and price came back to it",
+   "learned": "الاتجاه كان صح، والنزول السريع هو اللي عمل المكسب",
+   "learned_en": "The direction was right, and the fast fall made the gain"
   },
   {
    "n": 73,
    "sym": "NEARUSDT",
    "coin": "نير",
    "side": "short",
-   "entry": 2.157,
-   "approx": true,
-   "stop": 2.166,
-   "target": 2.114,
-   "qty": 347.705146,
+   "entry": 2.138,
+   "stop": 2.12731,
+   "target": 2.09524,
+   "qty": 350.795136,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5190,18 +5197,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T04:35:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T06:00:00Z",
+   "final": "win",
+   "net": 3.0,
+   "exit": 2.12731,
+   "closedAt": "2026-12-28T06:48:00Z",
+   "result": "نزلت لـ 2.108 (1.4%)، فالستوب اتنقل لمكسب 0.5%، ورجعت لمسته لـ 2.129",
+   "result_en": "It fell to 2.108 (1.4%), so the stop moved to 0.5% profit, and it came back to 2.129",
+   "learned": "بعد ما خرجنا نزلت لـ 2.07. الستوب القريب بيخرّجنا بدري ساعات",
+   "learned_en": "After we left it fell to 2.07. A close stop sometimes takes us out early"
   },
   {
    "n": 74,
    "sym": "ICPUSDT",
    "coin": "إنترنت كمبيوتر",
    "side": "short",
-   "entry": 1.385,
-   "approx": true,
-   "stop": 1.391,
-   "target": 1.357,
-   "qty": 541.516245,
+   "entry": 1.364,
+   "stop": 1.369456,
+   "target": 1.33672,
+   "qty": 549.853372,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5270,18 +5285,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T04:35:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T08:00:00Z",
+   "final": "loss",
+   "net": -3.75,
+   "exit": 1.369456,
+   "closedAt": "2026-12-28T09:49:00Z",
+   "result": "نزلت لـ 1.352 (0.9%) وما وصلتش 1%، ورجعت للستوب",
+   "result_en": "It fell to 1.352 (0.9%), short of 1%, and came back to the stop",
+   "learned": "خسارة عادية. على OKX كانت هتكسب، بس بنحسب على Binance",
+   "learned_en": "A normal loss. On OKX it would have won, but we count on Binance"
   },
   {
    "n": 75,
    "sym": "RENDERUSDT",
    "coin": "ريندر",
    "side": "short",
-   "entry": 0.991,
-   "approx": true,
-   "stop": 0.995,
-   "target": 0.971,
-   "qty": 756.811302,
+   "entry": 0.988,
+   "stop": 0.97812,
+   "target": 0.96824,
+   "qty": 759.109312,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5350,18 +5373,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T04:35:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T07:00:00Z",
+   "final": "win",
+   "net": 6.75,
+   "exit": 0.97812,
+   "closedAt": "2026-12-28T07:29:00Z",
+   "result": "نزلت لـ 0.969 (1.9%)، فالستوب اتنقل لمكسب 1%، ورجعت لمسته",
+   "result_en": "It fell to 0.969 (1.9%), so the stop moved to 1% profit, and price came back to it",
+   "learned": "كسر القاع نفع لأن بيتكوين كان نازل معاها",
+   "learned_en": "The break worked because Bitcoin was falling with it"
   },
   {
    "n": 76,
    "sym": "TIAUSDT",
    "coin": "سيليستيا",
    "side": "short",
-   "entry": 0.2328,
-   "approx": true,
-   "stop": 0.2337,
-   "target": 0.2281,
-   "qty": 3221.649485,
+   "entry": 0.2289,
+   "stop": 0.229816,
+   "target": 0.22432,
+   "qty": 3276.539974,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5424,18 +5455,26 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T04:35:00Z"
-   }
+   },
+   "enteredAt": "2026-12-28T08:00:00Z",
+   "final": "loss",
+   "net": -3.75,
+   "exit": 0.229816,
+   "closedAt": "2026-12-28T08:44:00Z",
+   "result": "دخلنا بعد نزلة كبيرة، ونزلت 0.5% بس، ورجعت للستوب",
+   "result_en": "We entered after a big fall, it dropped only 0.5% more, and came back to the stop",
+   "learned": "خسارة عادية، والقواعد اتنفذت",
+   "learned_en": "A normal loss, and the rules were followed"
   },
   {
    "n": 77,
    "sym": "APTUSDT",
    "coin": "أبتوس",
    "side": "short",
-   "entry": 0.3321,
-   "approx": true,
-   "stop": 0.3334,
-   "target": 0.3255,
-   "qty": 2258.355917,
+   "entry": 0.3318,
+   "stop": 0.325164,
+   "target": 0.32516,
+   "qty": 2260.39783,
    "lev": 75,
    "margin": 10,
    "forecast": 25,
@@ -5498,10 +5537,423 @@
      "goal": 0.02
     },
     "trailFrom": "2026-12-28T04:35:00Z"
+   },
+   "enteredAt": "2026-12-28T05:00:00Z",
+   "final": "win",
+   "net": 14.26,
+   "exit": 0.325164,
+   "closedAt": "2026-12-28T07:15:00Z",
+   "result": "نزلت لـ 0.3225 (2.8%)، فالستوب اتنقل لمكسب 2%، ورجعت لمسته",
+   "result_en": "It fell to 0.3225 (2.8%), so the stop moved to 2% profit, and price came back to it",
+   "learned": "دي كانت ريتيست كمان: رجعت لـ 0.3328 بعد الدخول ونزلت من عند المستوى",
+   "learned_en": "This was a retest too: it came back to 0.3328 after the entry and fell from the level"
+  },
+  {
+   "n": 78,
+   "sym": "NEARUSDT",
+   "coin": "نير",
+   "side": "short",
+   "entry": 2.157,
+   "approx": true,
+   "stop": 2.166,
+   "target": 2.114,
+   "qty": 347.705146,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 25,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-28T12:44:00Z",
+   "plan": "نستنى السعر يرجع لـ 2.157، ونبيع لو شمعة الساعة قفلت تحته، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% فوق الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتلغي لو السعر وصل 2.178، أو خط بيتكوين بقى طالع",
+   "plan_en": "Wait for price to come back to 2.157, and sell if the 1h candle closes below it, until 28 December 10 PM. Stop 0.4% above entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Cancelled if price reaches 2.178, or the Bitcoin line turns up",
+   "why": [
+    "الاتجاه: خط بيتكوين نازل على الساعة و4 ساعات، والعملة نازلة على 4 ساعات",
+    "قاع 2.157 لـ 2.167 مسك السعر 4 مرات، واتكسر بقفلة ساعة 8 الصبح. دلوقتي بقى مقاومة",
+    "السعر دلوقتي 2.131، تحت المستوى بـ 1.2%. بنستناه يرجع له"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is down on the 1h and 4h, and the coin is down on the 4h",
+    "The 2.157 to 2.167 low held price 4 times, then broke on a 1h close at 8 AM. It is resistance now",
+    "Price is 2.131, 1.2% below the level. We wait for it to come back"
+   ],
+   "wrong": "لو رجعت فوق سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% above the entry",
+   "weak": "السوق بيرتد من الصبح، والسعر ممكن يكمل طلوع",
+   "weak_en": "The market has been bouncing since the morning, and price may keep rising",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 2.167,
+     "lo": 2.157
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T23:00:00Z",
+     "p": 2.165,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T01:00:00Z",
+     "p": 2.167,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T03:00:00Z",
+     "p": 2.158,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "reject",
+    "touch": 2.157,
+    "close": 2.157,
+    "cancelHi": 2.178,
+    "cancelLo": 2.03,
+    "stopPct": 0.004,
+    "from": "2026-12-28T12:44:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-28T12:44:00Z"
+   }
+  },
+  {
+   "n": 79,
+   "sym": "ICPUSDT",
+   "coin": "إنترنت كمبيوتر",
+   "side": "short",
+   "entry": 1.385,
+   "approx": true,
+   "stop": 1.391,
+   "target": 1.357,
+   "qty": 541.516245,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 25,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-28T12:44:00Z",
+   "plan": "نستنى السعر يرجع لـ 1.385، ونبيع لو شمعة الساعة قفلت تحته، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% فوق الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتلغي لو السعر وصل 1.399، أو خط بيتكوين بقى طالع",
+   "plan_en": "Wait for price to come back to 1.385, and sell if the 1h candle closes below it, until 28 December 10 PM. Stop 0.4% above entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Cancelled if price reaches 1.399, or the Bitcoin line turns up",
+   "why": [
+    "الاتجاه: خط بيتكوين نازل على الساعة و4 ساعات، والعملة نازلة على 4 ساعات",
+    "قاع 1.385 لـ 1.392 مسك السعر 4 مرات، واتكسر بقفلة ساعة 10 الصبح. دلوقتي بقى مقاومة",
+    "السعر دلوقتي 1.370، تحت المستوى بـ 1.1%. بنستناه يرجع له"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is down on the 1h and 4h, and the coin is down on the 4h",
+    "The 1.385 to 1.392 low held price 4 times, then broke on a 1h close at 10 AM. It is resistance now",
+    "Price is 1.370, 1.1% below the level. We wait for it to come back"
+   ],
+   "wrong": "لو رجعت فوق سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% above the entry",
+   "weak": "خسرنا عليها الصبح في صفقة 74",
+   "weak_en": "We lost on it this morning in trade 74",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 1.392,
+     "lo": 1.385
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T23:00:00Z",
+     "p": 1.386,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T01:00:00Z",
+     "p": 1.39,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T02:00:00Z",
+     "p": 1.391,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T03:00:00Z",
+     "p": 1.392,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "reject",
+    "touch": 1.385,
+    "close": 1.385,
+    "cancelHi": 1.399,
+    "cancelLo": 1.32,
+    "stopPct": 0.004,
+    "from": "2026-12-28T12:44:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-28T12:44:00Z"
+   }
+  },
+  {
+   "n": 80,
+   "sym": "RENDERUSDT",
+   "coin": "ريندر",
+   "side": "short",
+   "entry": 0.991,
+   "approx": true,
+   "stop": 0.995,
+   "target": 0.971,
+   "qty": 756.811302,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 25,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-28T12:44:00Z",
+   "plan": "نستنى السعر يرجع لـ 0.991، ونبيع لو شمعة الساعة قفلت تحته، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% فوق الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتلغي لو السعر وصل 1.000، أو خط بيتكوين بقى طالع",
+   "plan_en": "Wait for price to come back to 0.991, and sell if the 1h candle closes below it, until 28 December 10 PM. Stop 0.4% above entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Cancelled if price reaches 1.000, or the Bitcoin line turns up",
+   "why": [
+    "الاتجاه: خط بيتكوين نازل على الساعة و4 ساعات، والعملة نازلة على 4 ساعات",
+    "قاع 0.991 لـ 0.995 مسك السعر 4 مرات، واتكسر بقفلة ساعة 9 الصبح. دلوقتي بقى مقاومة",
+    "السعر دلوقتي 0.982، تحت المستوى بـ 0.9%. بنستناه يرجع له"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is down on the 1h and 4h, and the coin is down on the 4h",
+    "The 0.991 to 0.995 low held price 4 times, then broke on a 1h close at 9 AM. It is resistance now",
+    "Price is 0.982, 0.9% below the level. We wait for it to come back"
+   ],
+   "wrong": "لو رجعت فوق سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% above the entry",
+   "weak": "أقل حركة للسعر 0.1%، فالستوب 4 خطوات بس",
+   "weak_en": "The smallest price step is 0.1%, so the stop is only 4 steps away",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.995,
+     "lo": 0.991
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T23:00:00Z",
+     "p": 0.995,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T01:00:00Z",
+     "p": 0.993,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T02:00:00Z",
+     "p": 0.994,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T03:00:00Z",
+     "p": 0.992,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "reject",
+    "touch": 0.991,
+    "close": 0.991,
+    "cancelHi": 1.0,
+    "cancelLo": 0.95,
+    "stopPct": 0.004,
+    "from": "2026-12-28T12:44:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-28T12:44:00Z"
+   }
+  },
+  {
+   "n": 81,
+   "sym": "TIAUSDT",
+   "coin": "سيليستيا",
+   "side": "short",
+   "entry": 0.2328,
+   "approx": true,
+   "stop": 0.2337,
+   "target": 0.2281,
+   "qty": 3221.649485,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 25,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-28T12:44:00Z",
+   "plan": "نستنى السعر يرجع لـ 0.2328، ونبيع لو شمعة الساعة قفلت تحته، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% فوق الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتلغي لو السعر وصل 0.2343، أو خط بيتكوين بقى طالع",
+   "plan_en": "Wait for price to come back to 0.2328, and sell if the 1h candle closes below it, until 28 December 10 PM. Stop 0.4% above entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Cancelled if price reaches 0.2343, or the Bitcoin line turns up",
+   "why": [
+    "الاتجاه: خط بيتكوين نازل على الساعة و4 ساعات، والعملة نازلة على 4 ساعات",
+    "قاع 0.2328 لـ 0.2331 مسك السعر 3 مرات، واتكسر بقفلة ساعة 10 الصبح. دلوقتي بقى مقاومة",
+    "السعر دلوقتي 0.2310، تحت المستوى بـ 0.8%. بنستناه يرجع له"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is down on the 1h and 4h, and the coin is down on the 4h",
+    "The 0.2328 to 0.2331 low held price 3 times, then broke on a 1h close at 10 AM. It is resistance now",
+    "Price is 0.2310, 0.8% below the level. We wait for it to come back"
+   ],
+   "wrong": "لو رجعت فوق سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% above the entry",
+   "weak": "خسرنا عليها الصبح في صفقة 76، والمنطقة ضيقة",
+   "weak_en": "We lost on it this morning in trade 76, and the zone is narrow",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.2331,
+     "lo": 0.2328
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T23:00:00Z",
+     "p": 0.233,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T02:00:00Z",
+     "p": 0.233,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T03:00:00Z",
+     "p": 0.2331,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "reject",
+    "touch": 0.2328,
+    "close": 0.2328,
+    "cancelHi": 0.2343,
+    "cancelLo": 0.222,
+    "stopPct": 0.004,
+    "from": "2026-12-28T12:44:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-28T12:44:00Z"
+   }
+  },
+  {
+   "n": 82,
+   "sym": "APTUSDT",
+   "coin": "أبتوس",
+   "side": "short",
+   "entry": 0.3321,
+   "approx": true,
+   "stop": 0.3334,
+   "target": 0.3255,
+   "qty": 2258.355917,
+   "lev": 75,
+   "margin": 10,
+   "forecast": 25,
+   "strategy": "(ب) كسر وريتيست",
+   "strategy_en": "(B) Break and retest",
+   "grade": "مطابقة",
+   "at": "2026-12-28T12:44:00Z",
+   "plan": "نستنى السعر يرجع لـ 0.3321، ونبيع لو شمعة الساعة قفلت تحته، لحد 28 ديسمبر 10 بالليل. الستوب 0.4% فوق الدخول. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. تتلغي لو السعر وصل 0.3351، أو خط بيتكوين بقى طالع",
+   "plan_en": "Wait for price to come back to 0.3321, and sell if the 1h candle closes below it, until 28 December 10 PM. Stop 0.4% above entry. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Cancelled if price reaches 0.3351, or the Bitcoin line turns up",
+   "why": [
+    "الاتجاه: خط بيتكوين نازل على الساعة و4 ساعات، والعملة نازلة على 4 ساعات",
+    "قاع 0.3321 لـ 0.3334 مسك السعر 3 مرات، واتكسر بقفلة ساعة 7 الصبح. دلوقتي بقى مقاومة",
+    "السعر دلوقتي 0.3264، تحت المستوى بـ 1.7%. بنستناه يرجع له"
+   ],
+   "why_en": [
+    "Trend: The Bitcoin line is down on the 1h and 4h, and the coin is down on the 4h",
+    "The 0.3321 to 0.3334 low held price 3 times, then broke on a 1h close at 7 AM. It is resistance now",
+    "Price is 0.3264, 1.7% below the level. We wait for it to come back"
+   ],
+   "wrong": "لو رجعت فوق سعر الدخول بـ 0.4%",
+   "wrong_en": "A move 0.4% above the entry",
+   "weak": "السعر لازم يطلع 1.7% الأول، فممكن ما يوصلش النهارده",
+   "weak_en": "Price must rise 1.7% first, so it may not get there today",
+   "marks": [
+    {
+     "type": "zone",
+     "hi": 0.3334,
+     "lo": 0.3321
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-27T23:00:00Z",
+     "p": 0.3334,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T02:00:00Z",
+     "p": 0.3328,
+     "s": "l"
+    },
+    {
+     "type": "touch",
+     "t": "2026-12-28T03:00:00Z",
+     "p": 0.3321,
+     "s": "l"
+    }
+   ],
+   "rule": {
+    "kind": "reject",
+    "touch": 0.3321,
+    "close": 0.3321,
+    "cancelHi": 0.3351,
+    "cancelLo": 0.312,
+    "stopPct": 0.004,
+    "from": "2026-12-28T12:44:00Z",
+    "until": "2026-12-28T20:00:00Z",
+    "notional": 750,
+    "hours": 24,
+    "trail": {
+     "from": 0.01,
+     "step": 0.005,
+     "goal": 0.02
+    },
+    "trailFrom": "2026-12-28T12:44:00Z"
    }
   }
  ],
  "lessons": [
+  {
+   "idea": "الاتجاه الأول، وبعدين نقطة الريتيست، وبعدين ندخل",
+   "what": "لما بيتكوين كسر خطه وقلبنا بيع، 4 من 6 كسبوا. الريتيست دخوله أحسن شوية في اختبار سنتين، بس بيفوّت النزلات السريعة",
+   "idea_en": "Direction first, then the retest point, then the entry",
+   "what_en": "When Bitcoin broke its line and we switched to selling, 4 of 6 won. The retest entry was a little better in a two-year test, but it misses fast falls",
+   "at": "2026-12-28T12:44:32Z"
+  },
   {
    "idea": "صفقات 52 لـ 60 اتعاد حسابها على 75x",
    "what": "الرصيد زاد 20.35$ (من 440.73$ لـ 461.08$)، لأن الأربع صفقات اللي دخلت طلعت بسرعة قبل ما ترجع. بس القرار جه بعد ما الأسعار بانت، و4 صفقات ما تثبتش حاجة. اختبار السنتين لسه بيقول إن ستوب 0.4% بيخسر حوالي 0.5$ في الصفقة في المتوسط",
@@ -5691,8 +6143,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. لو كسبنا 1% نحفظ 0.5%، ولو 2% نحفظ 1.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. At 1% profit we keep 0.5%, at 2% we keep 1.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين نازل على الساعة و4 ساعات (قفل 6 الصبح 48,578). بنبيع بس، وبندخل بعد قفلة ساعة تحت القاع.",
- "note_en": "Bitcoin is down on the 1h and the 4h (it closed at 48,578 at 6 AM). We only sell, and we enter after a 1h close below the low.",
+ "note": "بيتكوين نازل على الساعة و4 ساعات (قفل 2 الظهر 48,127). بنستنى السعر يرجع للقاع المكسور، ونبيع لو اترفض من عنده.",
+ "note_en": "Bitcoin is down on the 1h and the 4h (it closed at 48,127 at 2 PM). We wait for price to come back to the broken low, and sell if it is rejected there.",
  "noteUntil": "2026-12-28T20:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 1% ورجعنا، نحفظ حوالي 3$، ولو 2% نحفظ حوالي 10.5$. فلازم نكسب أكتر من نص الصفقات، أو كام صفقة تمشي بعيد.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 1% and price comes back, we keep about 3$, and at 2% about 10.5$. So we need to win more than half, or have a few trades that run far.",
