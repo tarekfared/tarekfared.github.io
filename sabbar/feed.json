@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:29:12Z",
+ "updatedAt": "2026-12-29T17:33:59Z",
  "balance": 467.73,
  "marks": {
   "1000PEPEUSDT": [
@@ -7282,7 +7282,12 @@
      ]
     },
     "trailFrom": "2026-12-28T20:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-29T17:33:59Z",
+   "result": "بيتكوين نازل على الساعة وعلى 4 ساعات، يعني مفيش سبب نشتري. ما دخلتش أصلًا",
+   "result_en": "Bitcoin is down on the 1h and the 4h, so there is no reason to buy. It never entered"
   },
   {
    "n": 98,
@@ -7811,7 +7816,12 @@
      ]
     },
     "trailFrom": "2026-12-29T06:26:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-29T17:33:59Z",
+   "result": "بيتكوين نازل على الساعة وعلى 4 ساعات، يعني مفيش سبب نشتري. ما دخلتش أصلًا",
+   "result_en": "Bitcoin is down on the 1h and the 4h, so there is no reason to buy. It never entered"
   },
   {
    "n": 105,
@@ -7884,7 +7894,12 @@
      ]
     },
     "trailFrom": "2026-12-29T06:26:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-29T17:33:59Z",
+   "result": "بيتكوين نازل على الساعة وعلى 4 ساعات، يعني مفيش سبب نشتري. ما دخلتش أصلًا",
+   "result_en": "Bitcoin is down on the 1h and the 4h, so there is no reason to buy. It never entered"
   },
   {
    "n": 106,
@@ -7957,7 +7972,12 @@
      ]
     },
     "trailFrom": "2026-12-29T06:26:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-29T17:33:59Z",
+   "result": "بيتكوين نازل على الساعة وعلى 4 ساعات، يعني مفيش سبب نشتري. ما دخلتش أصلًا",
+   "result_en": "Bitcoin is down on the 1h and the 4h, so there is no reason to buy. It never entered"
   },
   {
    "n": 107,
@@ -8048,7 +8068,12 @@
      ]
     },
     "trailFrom": "2026-12-29T06:26:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-29T17:33:59Z",
+   "result": "بيتكوين نازل على الساعة وعلى 4 ساعات، يعني مفيش سبب نشتري. ما دخلتش أصلًا",
+   "result_en": "Bitcoin is down on the 1h and the 4h, so there is no reason to buy. It never entered"
   },
   {
    "n": 108,
@@ -9151,8 +9176,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. من صفقة 86: لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. From trade 86: at 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين رجع نازل على الساعة وعلى 4 ساعات، والسعر حوالي 48,260 تحت متوسطاته. 10 أوامر بيع بمستويات جديدة لحد 30 ديسمبر 7 بالليل، وشرط بيتكوين بتاعهم متحقق دلوقتي. و5 أوامر شراء لحد 10 بالليل. مفيش صفقة مفتوحة.",
- "note_en": "Bitcoin is down again on the 1h and the 4h, at about 48,260 and below its averages. 10 short orders with fresh levels until 30 December 7 PM, and their Bitcoin condition is met now. 5 buy orders until 10 PM. No open trade.",
+ "note": "بيتكوين رجع نازل على الساعة وعلى 4 ساعات، والسعر حوالي 48,260 تحت متوسطاته. 10 أوامر بيع بس لحد 30 ديسمبر 7 بالليل. أوامر الشراء اتلغت كلها. مفيش صفقة مفتوحة.",
+ "note_en": "Bitcoin is down again on the 1h and the 4h, at about 48,260 and below its averages. Only 10 short orders until 30 December 7 PM. All buy orders were cancelled. No open trade.",
  "noteUntil": "2026-12-30T17:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 0.5% ورجعنا، نحفظ حوالي 1.1$، ولو 1% حوالي 3$، ولو 2% حوالي 10.5$. فلازم كام صفقة تمشي بعيد عشان تغطي الخسائر.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 0.5% and price comes back, we keep about 1.1$, at 1% about 3$, and at 2% about 10.5$. So a few trades have to run far to cover the losses.",
