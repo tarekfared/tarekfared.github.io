@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:26:56Z",
+ "updatedAt": "2026-12-29T06:27:21Z",
  "balance": 467.73,
  "marks": {
   "1000PEPEUSDT": [
@@ -7789,8 +7789,8 @@
    ],
    "wrong": "لو نزلت تحت سعر الدخول بـ 0.4%",
    "wrong_en": "A move 0.4% below the entry",
-   "weak": "طلعت 10% من امبارح، فممكن تكون تعبت",
-   "weak_en": "It is up 10% since yesterday, so it may be tired",
+   "weak": "طلعت 7% في 20 ساعة، فممكن تكون تعبت",
+   "weak_en": "It is up 7% in 20 hours, so it may be tired",
    "marks": [
     {
      "type": "zone",
