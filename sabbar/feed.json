@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T20:26:04Z",
- "balance": 467.73,
+ "updatedAt": "2026-12-30T08:26:49Z",
+ "balance": 474.12,
  "marks": {
   "1000PEPEUSDT": [
    {
@@ -8154,18 +8154,22 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 109,
    "sym": "HBARUSDT",
    "coin": "هيديرا",
    "side": "short",
-   "entry": 0.04479,
-   "approx": true,
-   "stop": 0.04497,
-   "target": 0.04389,
-   "qty": 16744.809109,
+   "entry": 0.04472,
+   "stop": 0.0449,
+   "target": 0.04383,
+   "qty": 16771.019678,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -8259,7 +8263,16 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "enteredAt": "2026-12-29T20:30:00Z",
+   "final": "loss",
+   "net": -3.77,
+   "exit": 0.0449,
+   "closedAt": "2026-12-29T21:05:00Z",
+   "result": "نزلت لـ 0.04461 بس (0.25%)، ورجعت بسرعة فوق القاع وضربت الستوب",
+   "result_en": "It fell only to 0.04461 (0.25%), then came back above the low and hit the stop",
+   "learned": "القاع اللي مسك 7 مرات قوي، ودي كانت نقطة الضعف المكتوبة. خسارة عادية والقواعد اتنفذت",
+   "learned_en": "A low that held 7 times is strong, which was the written weak point. A normal loss with the rules followed"
   },
   {
    "n": 110,
@@ -8334,7 +8347,12 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 111,
@@ -8415,7 +8433,12 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 112,
@@ -8496,7 +8519,12 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 113,
@@ -8631,7 +8659,12 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 114,
@@ -8706,7 +8739,12 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 115,
@@ -8787,18 +8825,22 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   },
   {
    "n": 116,
    "sym": "ONDOUSDT",
    "coin": "أوندو",
    "side": "short",
-   "entry": 0.1447,
-   "approx": true,
-   "stop": 0.1453,
-   "target": 0.1418,
-   "qty": 5183.137526,
+   "entry": 0.1445,
+   "stop": 0.1424,
+   "target": 0.1416,
+   "qty": 5190.311419,
    "lev": 75,
    "margin": 10,
    "forecast": 30,
@@ -8874,7 +8916,16 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "enteredAt": "2026-12-30T03:15:00Z",
+   "final": "win",
+   "net": 10.16,
+   "exit": 0.1424,
+   "closedAt": "2026-12-30T04:14:00Z",
+   "result": "نزلت 2% لـ 0.1416، فالستوب اتنقل لمكسب 1.5% ورجعت لمسته",
+   "result_en": "It fell 2% to 0.1416, so the stop moved to 1.5% profit, and price came back to it",
+   "learned": "الريتيست اتردّ زي الخطة. وفيها حظ: 2% اتلمست بالعافية، وبعد ساعة السعر طلع لـ 0.1464",
+   "learned_en": "The retest was rejected as planned. There was luck too: 2% was barely touched, and an hour later price was at 0.1464"
   },
   {
    "n": 117,
@@ -8955,7 +9006,12 @@
      ]
     },
     "trailFrom": "2026-12-29T17:29:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2026-12-30T08:26:49Z",
+   "result": "بيتكوين طلع فوق خطه النازل على الساعة، فأوامر البيع اتلغت من غير دخول",
+   "result_en": "Bitcoin rose above its falling 1h line, so the short orders were cancelled without an entry"
   }
  ],
  "lessons": [
@@ -9176,8 +9232,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. من صفقة 86: لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. From trade 86: at 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين نازل على الساعة وعلى 4 ساعات، حوالي 47,930. ARB وHBAR قفلوا ساعة تحت مستواهم ومستنيين الريتيست. 10 أوامر بيع لحد 30 ديسمبر 7 بالليل. مفيش صفقة مفتوحة.",
- "note_en": "Bitcoin is down on the 1h and the 4h, at about 47,930. ARB and HBAR closed an hour below their levels and wait for the retest. 10 short orders until 30 December 7 PM. No open trade.",
+ "note": "بيتكوين حوالي 48,700. الساعة طلعت فوق الخط النازل، و4 ساعات محصور، ومتوسط 20 لسه تحت متوسط 50 على الساعة. مفيش بيع ولا شراء دلوقتي. محضر الفيدرالي النهارده 9 بالليل.",
+ "note_en": "Bitcoin is at about 48,700. The 1h rose above its falling line, the 4h is between its lines, and the 1h 20 average is still below the 50. No short and no buy now. Fed minutes today at 9 PM.",
  "noteUntil": "2026-12-30T17:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 0.5% ورجعنا، نحفظ حوالي 1.1$، ولو 1% حوالي 3$، ولو 2% حوالي 10.5$. فلازم كام صفقة تمشي بعيد عشان تغطي الخسائر.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 0.5% and price comes back, we keep about 1.1$, at 1% about 3$, and at 2% about 10.5$. So a few trades have to run far to cover the losses.",
