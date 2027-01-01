@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T20:30:34Z",
+ "updatedAt": "2027-01-01T20:30:50Z",
  "balance": 474.12,
  "marks": {
   "1000PEPEUSDT": [
@@ -10552,8 +10552,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. من صفقة 86: لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. From trade 86: at 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين حوالي 48,880. خطه نازل على الساعة وطالع على 4 ساعات، فلا الشراء ولا البيع مسموح. مفيش مفتوح ولا مستني. المراجعة الجاية بكرة 10:25 الصبح.",
- "note_en": "Bitcoin is at about 48,880. Its line is down on the 1h and up on the 4h, so neither buys nor shorts are allowed. Nothing is open or waiting. Next check is tomorrow at 10:25 AM.",
+ "note": "بيتكوين حوالي 48,880. خطه على قفلة 10 بالليل طالع على الساعة وعلى 4 ساعات، فالبيع ممنوع. بس السعر تحت متوسطاته على الساعة، فالشراء كمان مستني. مفيش مفتوح ولا مستني. المراجعة الجاية بكرة 10:25 الصبح.",
+ "note_en": "Bitcoin is at about 48,880. At the 10 PM close its line is up on the 1h and the 4h, so shorts are not allowed. Price is below its 1h averages, so buys have to wait too. Nothing is open or waiting. Next check is tomorrow at 10:25 AM.",
  "noteUntil": "2027-01-02T08:25:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 0.5% ورجعنا، نحفظ حوالي 1.1$، ولو 1% حوالي 3$، ولو 2% حوالي 10.5$. فلازم كام صفقة تمشي بعيد عشان تغطي الخسائر.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 0.5% and price comes back, we keep about 1.1$, at 1% about 3$, and at 2% about 10.5$. So a few trades have to run far to cover the losses.",
