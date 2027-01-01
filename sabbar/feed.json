@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:56:20Z",
+ "updatedAt": "2027-01-01T06:57:17Z",
  "balance": 474.12,
  "marks": {
   "1000PEPEUSDT": [
@@ -9503,7 +9503,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 130,
@@ -9655,7 +9660,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 132,
@@ -9728,7 +9738,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 133,
@@ -9801,7 +9816,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 134,
@@ -9886,7 +9906,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 135,
@@ -9965,7 +9990,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 136,
@@ -10032,7 +10062,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 137,
@@ -10099,7 +10134,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 138,
@@ -10166,7 +10206,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   },
   {
    "n": 139,
@@ -10251,7 +10296,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T06:57:17Z",
+   "result": "اتسحب قبل ما يبدأ: اتسجل من غير ما نراجع خط العملة نفسها، وده شرط عندنا",
+   "result_en": "Withdrawn before it started: it was recorded without checking the coin's own line, which our rules require"
   }
  ],
  "lessons": [
@@ -10472,8 +10522,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. من صفقة 86: لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. From trade 86: at 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين حوالي 49,376. خطه طالع على الساعة وعلى 4 ساعات، بس السعر لسه تحت متوسطاته على الساعة. 16 أمر شراء مستنيين لحد 10 بالليل، وبعد خسارتين نلغي الباقي.",
- "note_en": "Bitcoin is at about 49,376. Its line is up on the 1h and the 4h, but price is still below its 1h averages. 16 buy orders wait until 10 PM, and after two losses the rest are cancelled.",
+ "note": "بيتكوين حوالي 49,340. خطه طالع على الساعة (والسعر لازق فيه) وعلى 4 ساعات، بس السعر لسه تحت متوسطاته على الساعة. 6 أوامر شراء مستنيين لحد 10 بالليل، و10 اتسحبوا لأن خط العملة ما اتراجعش.",
+ "note_en": "Bitcoin is at about 49,340. Its line is up on the 1h (price is right on it) and the 4h, but price is still below its 1h averages. 6 buy orders wait until 10 PM, and 10 were withdrawn because the coin's own line was not checked.",
  "noteUntil": "2027-01-01T20:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 0.5% ورجعنا، نحفظ حوالي 1.1$، ولو 1% حوالي 3$، ولو 2% حوالي 10.5$. فلازم كام صفقة تمشي بعيد عشان تغطي الخسائر.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 0.5% and price comes back, we keep about 1.1$, at 1% about 3$, and at 2% about 10.5$. So a few trades have to run far to cover the losses.",
