@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:57:17Z",
+ "updatedAt": "2027-01-01T16:14:30Z",
  "balance": 474.12,
  "marks": {
   "1000PEPEUSDT": [
@@ -9114,7 +9114,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T16:14:30Z",
+   "result": "العملة ما قفلتش فوق المستوى. وبيتكوين نزل وكسر خطه الطالع على الساعة، فاتلغى",
+   "result_en": "The coin never closed above the level. Bitcoin then fell and broke its rising 1h line, so the order was cancelled"
   },
   {
    "n": 125,
@@ -9187,7 +9192,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T16:14:30Z",
+   "result": "العملة عدت المستوى 1 الضهر، بس بيتكوين ما كانش سامح. وبيتكوين نزل وكسر خطه الطالع على الساعة، فاتلغى",
+   "result_en": "The coin passed the level at 1 PM but Bitcoin did not allow it. Bitcoin then fell and broke its rising 1h line, so the order was cancelled"
   },
   {
    "n": 126,
@@ -9266,7 +9276,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T16:14:30Z",
+   "result": "العملة عدت المستوى 4 العصر، بس بيتكوين ما كانش سامح. وبيتكوين نزل وكسر خطه الطالع على الساعة، فاتلغى",
+   "result_en": "The coin passed the level at 4 PM but Bitcoin did not allow it. Bitcoin then fell and broke its rising 1h line, so the order was cancelled"
   },
   {
    "n": 127,
@@ -9351,7 +9366,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T16:14:30Z",
+   "result": "العملة عدت المستوى 1 الضهر، بس بيتكوين ما كانش سامح. وبيتكوين نزل وكسر خطه الطالع على الساعة، فاتلغى",
+   "result_en": "The coin passed the level at 1 PM but Bitcoin did not allow it. Bitcoin then fell and broke its rising 1h line, so the order was cancelled"
   },
   {
    "n": 128,
@@ -9436,7 +9456,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T16:14:30Z",
+   "result": "العملة ما قفلتش فوق المستوى. وبيتكوين نزل وكسر خطه الطالع على الساعة، فاتلغى",
+   "result_en": "The coin never closed above the level. Bitcoin then fell and broke its rising 1h line, so the order was cancelled"
   },
   {
    "n": 129,
@@ -9587,7 +9612,12 @@
      ]
     },
     "trailFrom": "2027-01-01T06:56:00Z"
-   }
+   },
+   "final": "cancelled",
+   "net": 0,
+   "closedAt": "2027-01-01T16:14:30Z",
+   "result": "العملة ما قفلتش فوق المستوى. وبيتكوين نزل وكسر خطه الطالع على الساعة، فاتلغى",
+   "result_en": "The coin never closed above the level. Bitcoin then fell and broke its rising 1h line, so the order was cancelled"
   },
   {
    "n": 131,
@@ -10522,8 +10552,8 @@
  ],
  "system": "هامش 10$ وتداول يومي بس. رافعة 75x وستوب 0.4%، والخسارة حوالي 3.75$. من صفقة 86: لو كسبنا 0.5% نحفظ 0.25%، ولو 1% نحفظ 0.5%، ونكمل. صفقات 52 لـ 60 كانت على 12x، واتعاد حسابها على 75x يوم 27 ديسمبر.",
  "system_en": "10$ margin and day trades only. 75x leverage and a 0.4% stop, with a loss of about 3.75$. From trade 86: at 0.5% profit we keep 0.25%, at 1% we keep 0.5%, and so on. Trades 52 to 60 were on 12x, and were recalculated at 75x on 27 December.",
- "note": "بيتكوين حوالي 49,340. خطه طالع على الساعة (والسعر لازق فيه) وعلى 4 ساعات، بس السعر لسه تحت متوسطاته على الساعة. 6 أوامر شراء مستنيين لحد 10 بالليل، و10 اتسحبوا لأن خط العملة ما اتراجعش.",
- "note_en": "Bitcoin is at about 49,340. Its line is up on the 1h (price is right on it) and the 4h, but price is still below its 1h averages. 6 buy orders wait until 10 PM, and 10 were withdrawn because the coin's own line was not checked.",
+ "note": "بيتكوين نزل لـ 48,548 ورجع حوالي 49,100. كسر خطه الطالع على الساعة، بس خط 4 ساعات لسه طالع، فلا الشراء ولا البيع مسموح. 6 أوامر شراء اتلغوا من غير دخول. مفيش مفتوح ولا مستني.",
+ "note_en": "Bitcoin fell to 48,548 and came back to about 49,100. It broke its rising 1h line, but the 4h line is still up, so neither buys nor shorts are allowed. 6 buy orders were cancelled without an entry. Nothing is open or waiting.",
  "noteUntil": "2027-01-01T20:00:00Z",
  "breakeven": "الخسارة على 75x حوالي 3.75$. لو كسبنا 0.5% ورجعنا، نحفظ حوالي 1.1$، ولو 1% حوالي 3$، ولو 2% حوالي 10.5$. فلازم كام صفقة تمشي بعيد عشان تغطي الخسائر.",
  "breakeven_en": "A loss on 75x is about 3.75$. If we reach 0.5% and price comes back, we keep about 1.1$, at 1% about 3$, and at 2% about 10.5$. So a few trades have to run far to cover the losses.",
